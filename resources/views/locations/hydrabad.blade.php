@@ -3,1879 +3,1843 @@
 @section('title', 'Hydrabad - Kraft Mobility')
 
 @push('styles')
-<link rel="stylesheet" href="{{ asset('locations/locations.css') }}">
+  <link rel="stylesheet" href="{{ asset('locations/locations.css') }}">
 @endpush
 
 @section('content')
 
-    <section class="location-hero">
-      <img
-        src="{{ asset('assets/images/hyderabad.bg.png') }}"
-        alt="About Background"
-        class="hero-image"
-      />
+  <section class="location-hero">
+    <img src="{{ asset('assets/images/hyderabad.bg.png') }}" alt="About Background" class="hero-image" />
 
-      <!-- <div class="hero-overlay"></div>
+    <!-- <div class="hero-overlay"></div>
 
-      <div class="hero-content">
-        <h1>HYDERABAD</h1>
-      </div> -->
-    </section>
+              <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
+                <h1>HYDERABAD</h1>
+              </div> -->
+  </section>
 
-    <section class="location-intro">
-      <div class="intro-container">
-        <h1 class="section-title">Hyderabad - General Overview</h1>
+  <section class="location-intro">
+    <div class="intro-container">
+      <h1 class="section-title">Hyderabad - General Overview</h1>
 
-        <div class="intro-content">
-          <p>
-            Hyderabad is the capital city of Telangana, located in south-central
-            India along the Musi River. The city sits on the Deccan Plateau at
-            an average elevation of 542 meters (1,778 feet) above sea level. It
-            is known for its rocky terrain, granite formations, and a unique
-            blend of historical and modern urban landscapes.
-          </p>
+      <div class="intro-content" data-aos="fade-right">
+        <p>
+          Hyderabad is the capital city of Telangana, located in south-central
+          India along the Musi River. The city sits on the Deccan Plateau at
+          an average elevation of 542 meters (1,778 feet) above sea level. It
+          is known for its rocky terrain, granite formations, and a unique
+          blend of historical and modern urban landscapes.
+        </p>
 
-          <p><strong>Area:</strong> Approximately 650 Square Kilometres</p>
+        <p><strong>Area:</strong> Approximately 650 Square Kilometres</p>
 
-          <p>
-            Founded in 1591 by Muhammad Quli Qutb Shah of the Qutb Shahi
-            dynasty, Hyderabad has grown into a major metropolitan region along
-            with Secunderabad and Cyberabad. The city is widely known as the
-            “City of Pearls” and is a leading pharmaceutical and IT hub of
-            India.
-          </p>
+        <p>
+          Founded in 1591 by Muhammad Quli Qutb Shah of the Qutb Shahi
+          dynasty, Hyderabad has grown into a major metropolitan region along
+          with Secunderabad and Cyberabad. The city is widely known as the
+          “City of Pearls” and is a leading pharmaceutical and IT hub of
+          India.
+        </p>
+      </div>
+
+      <div class="facts-grid">
+        <div class="fact-card" data-aos="zoom-in">
+          <h3>Climate</h3>
+          <p><strong>Summer:</strong> March–June (Up to 42°C)</p>
+          <p><strong>Monsoon:</strong> June–September (Moderate Rainfall)</p>
+          <p><strong>Winter:</strong> November–February (12°C–25°C)</p>
+          <p><strong>Best Time:</strong> October to February</p>
         </div>
 
-        <div class="facts-grid">
-          <div class="fact-card">
-            <h3>Climate</h3>
-            <p><strong>Summer:</strong> March–June (Up to 42°C)</p>
-            <p><strong>Monsoon:</strong> June–September (Moderate Rainfall)</p>
-            <p><strong>Winter:</strong> November–February (12°C–25°C)</p>
-            <p><strong>Best Time:</strong> October to February</p>
-          </div>
+        <div class="fact-card" data-aos="zoom-in">
+          <h3>Key Info</h3>
+          <p><strong>Time Zone:</strong> IST (UTC +5:30)</p>
+          <p><strong>Population:</strong> ~10.8 Million</p>
+          <p><strong>Languages:</strong> Telugu, Urdu, Hindi, English</p>
+          <p><strong>Literacy:</strong> 83%</p>
+        </div>
 
-          <div class="fact-card">
-            <h3>Key Info</h3>
-            <p><strong>Time Zone:</strong> IST (UTC +5:30)</p>
-            <p><strong>Population:</strong> ~10.8 Million</p>
-            <p><strong>Languages:</strong> Telugu, Urdu, Hindi, English</p>
-            <p><strong>Literacy:</strong> 83%</p>
-          </div>
+        <div class="fact-card" data-aos="zoom-in">
+          <h3>Holidays</h3>
+          <p><strong>Republic Day:</strong> 26th Jan</p>
+          <p><strong>Independence Day:</strong> 15th Aug</p>
+          <p><strong>Gandhi Jayanti:</strong> 2nd Oct</p>
+        </div>
 
-          <div class="fact-card">
-            <h3>Holidays</h3>
-            <p><strong>Republic Day:</strong> 26th Jan</p>
-            <p><strong>Independence Day:</strong> 15th Aug</p>
-            <p><strong>Gandhi Jayanti:</strong> 2nd Oct</p>
-          </div>
+        <div class="fact-card" data-aos="zoom-in">
+          <h3>Emergency</h3>
+          <p><strong>Police:</strong> 100</p>
+          <p><strong>Fire:</strong> 101</p>
+          <p><strong>Ambulance:</strong> 108</p>
+          <p><strong>All-in-One:</strong> 112</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-          <div class="fact-card">
-            <h3>Emergency</h3>
-            <p><strong>Police:</strong> 100</p>
-            <p><strong>Fire:</strong> 101</p>
-            <p><strong>Ambulance:</strong> 108</p>
-            <p><strong>All-in-One:</strong> 112</p>
+  <section class="location-details">
+    <div class="details-container">
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/housing-overview-pune-locatons.png') }}" alt="Housing in Pune" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Housing Overview</h2>
+
+          <div class="detail-content">
+            <h3>Neighbourhoods & Areas</h3>
+            <p>
+              Hyderabad’s rental market has grown steadily over the last
+              decade, driven largely by its booming IT and business ecosystem.
+              With major technology hubs such as HITEC City, Gachibowli,
+              Nanakramguda, and the Financial District, demand for quality
+              housing—particularly in western Hyderabad— has increased
+              significantly.
+            </p>
+            <p>
+              While central Hyderabad features older neighbourhoods and
+              heritage-style buildings, western Hyderabad offers modern gated
+              communities, high-rise apartments, and villa developments that
+              are preferred by expatriates and corporate professionals.
+              Although public transport options include metro rail, buses, and
+              auto rickshaws, expats generally prefer personal vehicles or
+              chauffeur-driven cabs due to comfort and convenience.
+            </p>
+            <p>
+              Preferred residential areas include
+              <strong>
+                Gachibowli, HITEC City, Kondapur, Jubilee Hills, Banjara
+                Hills, Madhapur, Manikonda, Puppalaguda, Kokapet, Narsingi </strong>. These localities offer superior
+              infrastructure, proximity to
+              IT hubs, international schools, hospitals, and modern lifestyle
+              amenities.
+            </p>
+
+            <h3>Housing Options</h3>
+
+            <h4>Temporary Accommodation</h4>
+            <p>
+              Hyderabad offers a wide range of premium hotels and serviced
+              residences for short-term stays, especially in the IT corridor
+              and central areas. Advance booking is recommended during peak
+              business seasons, major conferences, and festival periods such
+              as Dussehra and Diwali.
+            </p>
+            <p>
+              Popular options include ITC Kohenur, Trident Hyderabad, Taj
+              Krishna, Hyatt Hyderabad Gachibowli, The Westin Hyderabad
+              Mindspace, and Novotel Hyderabad Convention Centre.
+            </p>
+
+            <h4>Long Term Accommodation</h4>
+            <p>
+              Long-term housing options in Hyderabad include independent
+              houses, villas, and high-rise apartments. Gated
+              communities—particularly in Gachibowli, Nanakramguda, Kokapet,
+              and Kondapur—offer enhanced security, power backup, clubhouse
+              facilities, swimming pools, gyms, landscaped gardens, and
+              in-house maintenance services.
+            </p>
+            <p>
+              Independent houses, mainly found in Jubilee Hills, Banjara
+              Hills, and Begumpet, provide more space and privacy but may
+              require private security and additional maintenance
+              arrangements.
+            </p>
+            <p>
+              Villa communities are commonly located in Narsingi, Kokapet,
+              Tellapur, and parts of Gachibowli, offering premium living with
+              community-level amenities.
+            </p>
+
+            <h3>Community Profile</h3>
+            <p><strong>Breakdown of available properties:</strong></p>
+            <ul>
+              <li>Houses: ~20% (Furnished ~22%, Unfurnished ~78%)</li>
+              <li>Apartments: ~80% (Furnished ~25%, Unfurnished ~75%)</li>
+            </ul>
+
+            <h4>Houses</h4>
+            <p>
+              <strong>Availability:</strong> Moderate.<br />
+              <strong>Types:</strong> Detached (~35%), Semi-detached
+              (~65%).<br />
+              <strong>Style:</strong> Spacious 3–5 bedroom bungalows with
+              balconies, garden areas, and large living spaces.<br />
+              <strong>Average Age:</strong> 10–15 years.<br />
+              <strong>New Construction (&lt;5 years):</strong> ~15%, mostly in
+              newly developed suburbs.
+            </p>
+
+            <h4>Apartments</h4>
+            <p>
+              <strong>Availability:</strong> Excellent (Mid-rise ~45%,
+              High-rise ~55%).<br />
+              <strong>Style:</strong> Typically 2–4 bedroom apartments with
+              attached bathrooms, modular kitchens, open living areas, and
+              balconies.<br />
+              <strong>Average Age:</strong> 3–10 years.<br />
+              <strong>New Construction (&lt;5 years):</strong> ~30%,
+              especially near the Financial District, Kokapet, and Tellapur.
+            </p>
+
+            <p>
+              Hyderabad’s apartment market is among the fastest-growing in
+              India due to rapid IT expansion, strong infrastructure
+              development, and excellent airport connectivity.
+            </p>
+            <p>
+              <em>
+                It is advisable to visit shortlisted neighbourhoods at
+                different times of the day to assess traffic conditions, noise
+                levels, parking availability, and commute times.
+              </em>
+            </p>
+
+            <h3>Serviced Apartments</h3>
+            <p>
+              Serviced apartments in Hyderabad are commonly found in HITEC
+              City, Gachibowli, Madhapur, Kondapur, Manikonda, and Banjara
+              Hills. These are broadly categorized as:
+            </p>
+
+            <p>
+              <strong>A. Professionally Managed Serviced Apartments</strong><br />
+              • Located in prime business districts.<br />
+              • Offer housekeeping, security, laundry, Wi-Fi, and kitchen
+              facilities.<br />
+              • Suitable for expatriates, corporate travellers, and relocating
+              families.
+            </p>
+
+            <p>
+              <strong>B. Stand-Alone Serviced Apartments</strong><br />
+              • Common in Madhapur, Kondapur, and Manikonda.<br />
+              • Quality and services vary based on the operator.<br />
+              • Careful inspection is recommended before finalizing.
+            </p>
+
+            <p>
+              <strong>C. Guest Houses</strong><br />
+              • Generally used by corporates for short-term staff stays.<br />
+              • Shared facilities and inconsistent standards.<br />
+              • Not recommended for expatriates or families.
+            </p>
+
+            <h3>Rental Deposit</h3>
+            <p>
+              Hyderabad typically follows a security deposit of 2 to 5 months’
+              rent, depending on the locality and type of property. Premium
+              apartments and villas may require higher deposits due to
+              maintenance and amenities.
+            </p>
+
+            <h3>Things to Consider Before Signing a Lease</h3>
+
+            <h4>Convenience</h4>
+            <ul>
+              <li>Proximity to IT hubs and workplaces</li>
+              <li>Access to international schools</li>
+              <li>Nearby malls, supermarkets, and daily conveniences</li>
+              <li>Traffic congestion and commute times</li>
+              <li>Hospitals and emergency services</li>
+            </ul>
+
+            <h4>Environment</h4>
+            <ul>
+              <li>Gated vs. independent living</li>
+              <li>Safety and security</li>
+              <li>Road quality and noise levels</li>
+              <li>Green surroundings and community lifestyle</li>
+            </ul>
+
+            <h4>Budget</h4>
+            <p>
+              Confirm whether the quoted rent includes maintenance charges.
+              Utilities such as electricity, water, gas, and internet are
+              generally paid separately by the tenant. Parking and clubhouse
+              fees may also apply.
+            </p>
+
+            <h4>Checklist</h4>
+            <ul>
+              <li>Building age and construction quality</li>
+              <li>Layout, ventilation, and natural light</li>
+              <li>Water supply reliability</li>
+              <li>Internet and fiber connectivity</li>
+              <li>Power backup and lift availability</li>
+              <li>Parking and security arrangements</li>
+              <li>Checks for seepage or dampness</li>
+            </ul>
+
+            <h4>Lease Clause Considerations</h4>
+            <ul>
+              <li>Diplomatic clause (important for expatriates)</li>
+              <li>Notice period and lock-in terms</li>
+              <li>Maintenance responsibilities</li>
+              <li>Painting and pest control before move-in</li>
+              <li>Security deposit refund terms</li>
+            </ul>
+
+            <h3>Market Practice and Lease Terms</h3>
+            <ol>
+              <li>Typical lease period: 11 months</li>
+              <li>Security deposit: 2–5 months’ rent</li>
+              <li>Rent payment: Monthly in advance</li>
+              <li>Brokerage: One month’s rent (standard)</li>
+              <li>Lock-in period: Negotiable</li>
+              <li>Lease registration: Optional for 11-month agreements</li>
+            </ol>
+
+            <h3>Furniture Leasing</h3>
+            <p>
+              Furniture and appliance leasing is widely available through
+              local vendors and online rental companies. Options include full
+              furnishing packages, modular kitchens, appliance-only rentals,
+              and flexible short-term or long-term plans. Availability is
+              generally better in IT corridor areas due to higher demand.
+            </p>
           </div>
         </div>
       </div>
-    </section>
 
-    <section class="location-details">
-      <div class="details-container">
-        <div class="detail-row">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/housing-overview-pune-locatons.jpg') }}"
-              alt="Housing in Pune"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Housing Overview</h2>
+      <div class="detail-row reverse-layout" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/Finanace-overview-pune-locatons.jpg') }}" alt="Financial Services" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Financial Services Overview</h2>
 
-            <div class="detail-content">
-              <h3>Neighbourhoods & Areas</h3>
-              <p>
-                Hyderabad’s rental market has grown steadily over the last
-                decade, driven largely by its booming IT and business ecosystem.
-                With major technology hubs such as HITEC City, Gachibowli,
-                Nanakramguda, and the Financial District, demand for quality
-                housing—particularly in western Hyderabad— has increased
-                significantly.
-              </p>
-              <p>
-                While central Hyderabad features older neighbourhoods and
-                heritage-style buildings, western Hyderabad offers modern gated
-                communities, high-rise apartments, and villa developments that
-                are preferred by expatriates and corporate professionals.
-                Although public transport options include metro rail, buses, and
-                auto rickshaws, expats generally prefer personal vehicles or
-                chauffeur-driven cabs due to comfort and convenience.
-              </p>
-              <p>
-                Preferred residential areas include
-                <strong>
-                  Gachibowli, HITEC City, Kondapur, Jubilee Hills, Banjara
-                  Hills, Madhapur, Manikonda, Puppalaguda, Kokapet, Narsingi </strong
-                >. These localities offer superior infrastructure, proximity to
-                IT hubs, international schools, hospitals, and modern lifestyle
-                amenities.
-              </p>
+          <div class="detail-content">
+            <p>
+              Hyderabad has a well-developed financial and banking
+              infrastructure with a strong presence of national, private, and
+              international banks. The city offers comprehensive banking,
+              currency exchange, and digital payment services to support
+              residents, expatriates, and international businesses.
+            </p>
 
-              <h3>Housing Options</h3>
+            <h3>Currency</h3>
+            <p>
+              The official currency of India is the
+              <strong>Indian Rupee (INR)</strong>.
+            </p>
+            <ul>
+              <li><strong>Coins:</strong> ₹1, ₹2, ₹5, ₹10</li>
+              <li>
+                <strong>Banknotes:</strong> ₹10, ₹20, ₹50, ₹100, ₹200, ₹500,
+                and ₹2000
+              </li>
+            </ul>
 
-              <h4>Temporary Accommodation</h4>
-              <p>
-                Hyderabad offers a wide range of premium hotels and serviced
-                residences for short-term stays, especially in the IT corridor
-                and central areas. Advance booking is recommended during peak
-                business seasons, major conferences, and festival periods such
-                as Dussehra and Diwali.
-              </p>
-              <p>
-                Popular options include ITC Kohenur, Trident Hyderabad, Taj
-                Krishna, Hyatt Hyderabad Gachibowli, The Westin Hyderabad
-                Mindspace, and Novotel Hyderabad Convention Centre.
-              </p>
+            <h3>Currency Exchange</h3>
+            <ul>
+              <li>
+                Current exchange rates can be checked through newspapers,
+                banks, authorised currency exchange counters, or online
+                platforms.
+              </li>
+              <li>
+                Foreign currencies can be exchanged at major hotels, airports,
+                and government-approved money changers across Hyderabad.
+              </li>
+              <li>
+                Authorised Forex centres are commonly found in Banjara Hills,
+                Jubilee Hills, HITEC City, Begumpet, and Secunderabad.
+              </li>
+            </ul>
 
-              <h4>Long Term Accommodation</h4>
-              <p>
-                Long-term housing options in Hyderabad include independent
-                houses, villas, and high-rise apartments. Gated
-                communities—particularly in Gachibowli, Nanakramguda, Kokapet,
-                and Kondapur—offer enhanced security, power backup, clubhouse
-                facilities, swimming pools, gyms, landscaped gardens, and
-                in-house maintenance services.
-              </p>
-              <p>
-                Independent houses, mainly found in Jubilee Hills, Banjara
-                Hills, and Begumpet, provide more space and privacy but may
-                require private security and additional maintenance
-                arrangements.
-              </p>
-              <p>
-                Villa communities are commonly located in Narsingi, Kokapet,
-                Tellapur, and parts of Gachibowli, offering premium living with
-                community-level amenities.
-              </p>
+            <h3>Credit Cards</h3>
+            <p>
+              Credit cards are widely accepted throughout Hyderabad,
+              especially in shopping malls, restaurants, hotels, supermarkets,
+              fuel stations, and online platforms.
+            </p>
+            <p>
+              Most banks issue credit cards with revolving credit, EMI
+              facilities, and cash advance options.
+            </p>
+            <p>
+              <strong>RuPay, VISA, and MasterCard</strong> are widely
+              accepted. <strong>American Express</strong> cards may have
+              limited acceptance and should be confirmed in advance.
+            </p>
+            <p>
+              <em>
+                Note: International cards may be subject to foreign
+                transaction fees. Please check with your issuing bank for
+                details.
+              </em>
+            </p>
 
-              <h3>Community Profile</h3>
-              <p><strong>Breakdown of available properties:</strong></p>
-              <ul>
-                <li>Houses: ~20% (Furnished ~22%, Unfurnished ~78%)</li>
-                <li>Apartments: ~80% (Furnished ~25%, Unfurnished ~75%)</li>
-              </ul>
+            <h3>ATMs</h3>
+            <p>
+              Hyderabad has an extensive ATM network across residential areas,
+              commercial zones, and IT corridors.
+            </p>
+            <ul>
+              <li>Withdrawals from your own bank’s ATM are usually free</li>
+              <li>
+                Withdrawals from other banks’ ATMs are free up to a monthly
+                limit, after which nominal charges apply
+              </li>
+              <li>
+                Daily withdrawal limits typically range between ₹20,000 and
+                ₹50,000, depending on the bank
+              </li>
+              <li>
+                Cash is still commonly used in local markets and auto
+                rickshaws, though digital payments are rapidly increasing
+              </li>
+            </ul>
 
-              <h4>Houses</h4>
-              <p>
-                <strong>Availability:</strong> Moderate.<br />
-                <strong>Types:</strong> Detached (~35%), Semi-detached
-                (~65%).<br />
-                <strong>Style:</strong> Spacious 3–5 bedroom bungalows with
-                balconies, garden areas, and large living spaces.<br />
-                <strong>Average Age:</strong> 10–15 years.<br />
-                <strong>New Construction (&lt;5 years):</strong> ~15%, mostly in
-                newly developed suburbs.
-              </p>
+            <h3>Traveller’s Cheques</h3>
+            <p>
+              Traveller’s cheques can be purchased or encashed at major banks
+              and authorised currency exchangers in Hyderabad.
+            </p>
+            <p>
+              Commonly available currencies include
+              <strong>US Dollar and British Pound Sterling</strong>.
+            </p>
+            <p>
+              A valid passport is required when buying or encashing
+              traveller’s cheques.
+            </p>
 
-              <h4>Apartments</h4>
-              <p>
-                <strong>Availability:</strong> Excellent (Mid-rise ~45%,
-                High-rise ~55%).<br />
-                <strong>Style:</strong> Typically 2–4 bedroom apartments with
-                attached bathrooms, modular kitchens, open living areas, and
-                balconies.<br />
-                <strong>Average Age:</strong> 3–10 years.<br />
-                <strong>New Construction (&lt;5 years):</strong> ~30%,
-                especially near the Financial District, Kokapet, and Tellapur.
-              </p>
+            <h3>Opening a Bank Account in Hyderabad</h3>
+            <p>
+              Hyderabad has branches of all major public-sector,
+              private-sector, and international banks.
+            </p>
+            <p>
+              <strong>Typical Banking Hours:</strong><br />
+              Most banks operate from 10:00 – 16:00 (Monday to Friday).<br />
+              Some private banks may offer extended hours.
+            </p>
+            <p>
+              Under Indian Foreign Exchange and Income Tax regulations,
+              foreign nationals working in India are generally permitted to
+              open
+              <strong>one bank account per city</strong>.
+            </p>
 
-              <p>
-                Hyderabad’s apartment market is among the fastest-growing in
-                India due to rapid IT expansion, strong infrastructure
-                development, and excellent airport connectivity.
-              </p>
-              <p>
-                <em>
-                  It is advisable to visit shortlisted neighbourhoods at
-                  different times of the day to assess traffic conditions, noise
-                  levels, parking availability, and commute times.
-                </em>
-              </p>
+            <p>
+              Relocation consultants or HR representatives may assist with
+              opening the following account types:
+            </p>
+            <ul>
+              <li>Savings Account</li>
+              <li>Salary Account</li>
+              <li>Checking Account</li>
+              <li>Joint or Individual Accounts</li>
+            </ul>
 
-              <h3>Serviced Apartments</h3>
-              <p>
-                Serviced apartments in Hyderabad are commonly found in HITEC
-                City, Gachibowli, Madhapur, Kondapur, Manikonda, and Banjara
-                Hills. These are broadly categorized as:
-              </p>
+            <h3>Recommended Banks in Hyderabad</h3>
+            <ul>
+              <li>HDFC Bank</li>
+              <li>ICICI Bank</li>
+              <li>State Bank of India (SBI)</li>
+              <li>Axis Bank</li>
+              <li>Kotak Mahindra Bank</li>
+              <li>Yes Bank</li>
+              <li>HSBC</li>
+              <li>Standard Chartered Bank</li>
+            </ul>
 
-              <p>
-                <strong>A. Professionally Managed Serviced Apartments</strong
-                ><br />
-                • Located in prime business districts.<br />
-                • Offer housekeeping, security, laundry, Wi-Fi, and kitchen
-                facilities.<br />
-                • Suitable for expatriates, corporate travellers, and relocating
-                families.
-              </p>
+            <h3>Documents Required</h3>
+            <p>
+              Documentation requirements may vary slightly by bank but
+              generally include:
+            </p>
+            <ul>
+              <li>Completed account opening form</li>
+              <li>Passport and valid visa</li>
+              <li>Employer’s letter (if employed in India)</li>
+              <li>Proof of residence (rental or lease agreement)</li>
+              <li>Passport-sized photographs</li>
+              <li>Residential Permit (if applicable)</li>
+            </ul>
+            <p>
+              Account opening usually takes
+              <strong>2 to 10 working days</strong>, subject to document
+              verification. ATM/debit cards are issued upon request.
+            </p>
 
-              <p>
-                <strong>B. Stand-Alone Serviced Apartments</strong><br />
-                • Common in Madhapur, Kondapur, and Manikonda.<br />
-                • Quality and services vary based on the operator.<br />
-                • Careful inspection is recommended before finalizing.
-              </p>
-
-              <p>
-                <strong>C. Guest Houses</strong><br />
-                • Generally used by corporates for short-term staff stays.<br />
-                • Shared facilities and inconsistent standards.<br />
-                • Not recommended for expatriates or families.
-              </p>
-
-              <h3>Rental Deposit</h3>
-              <p>
-                Hyderabad typically follows a security deposit of 2 to 5 months’
-                rent, depending on the locality and type of property. Premium
-                apartments and villas may require higher deposits due to
-                maintenance and amenities.
-              </p>
-
-              <h3>Things to Consider Before Signing a Lease</h3>
-
-              <h4>Convenience</h4>
-              <ul>
-                <li>Proximity to IT hubs and workplaces</li>
-                <li>Access to international schools</li>
-                <li>Nearby malls, supermarkets, and daily conveniences</li>
-                <li>Traffic congestion and commute times</li>
-                <li>Hospitals and emergency services</li>
-              </ul>
-
-              <h4>Environment</h4>
-              <ul>
-                <li>Gated vs. independent living</li>
-                <li>Safety and security</li>
-                <li>Road quality and noise levels</li>
-                <li>Green surroundings and community lifestyle</li>
-              </ul>
-
-              <h4>Budget</h4>
-              <p>
-                Confirm whether the quoted rent includes maintenance charges.
-                Utilities such as electricity, water, gas, and internet are
-                generally paid separately by the tenant. Parking and clubhouse
-                fees may also apply.
-              </p>
-
-              <h4>Checklist</h4>
-              <ul>
-                <li>Building age and construction quality</li>
-                <li>Layout, ventilation, and natural light</li>
-                <li>Water supply reliability</li>
-                <li>Internet and fiber connectivity</li>
-                <li>Power backup and lift availability</li>
-                <li>Parking and security arrangements</li>
-                <li>Checks for seepage or dampness</li>
-              </ul>
-
-              <h4>Lease Clause Considerations</h4>
-              <ul>
-                <li>Diplomatic clause (important for expatriates)</li>
-                <li>Notice period and lock-in terms</li>
-                <li>Maintenance responsibilities</li>
-                <li>Painting and pest control before move-in</li>
-                <li>Security deposit refund terms</li>
-              </ul>
-
-              <h3>Market Practice and Lease Terms</h3>
-              <ol>
-                <li>Typical lease period: 11 months</li>
-                <li>Security deposit: 2–5 months’ rent</li>
-                <li>Rent payment: Monthly in advance</li>
-                <li>Brokerage: One month’s rent (standard)</li>
-                <li>Lock-in period: Negotiable</li>
-                <li>Lease registration: Optional for 11-month agreements</li>
-              </ol>
-
-              <h3>Furniture Leasing</h3>
-              <p>
-                Furniture and appliance leasing is widely available through
-                local vendors and online rental companies. Options include full
-                furnishing packages, modular kitchens, appliance-only rentals,
-                and flexible short-term or long-term plans. Availability is
-                generally better in IT corridor areas due to higher demand.
-              </p>
-            </div>
+            <h3>Internet Banking Services</h3>
+            <p>
+              Most major banks in Hyderabad provide comprehensive online and
+              mobile banking services, including:
+            </p>
+            <ul>
+              <li>Balance and transaction enquiries</li>
+              <li>Domestic and international fund transfers</li>
+              <li>Utility bill payments and mobile/DTH recharges</li>
+              <li>Online tax payments</li>
+              <li>E-commerce transactions</li>
+              <li>Forex services and remittance management</li>
+            </ul>
+            <p>
+              Internet banking platforms are generally secure, user-friendly,
+              and available 24/7 through mobile apps and web portals.
+            </p>
           </div>
         </div>
+      </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/Finanace-overview-pune-locatons.jpg') }}"
-              alt="Financial Services"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Financial Services Overview</h2>
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/healthcare-pune-locatons.png') }}" alt="Healthcare" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Healthcare</h2>
 
-            <div class="detail-content">
-              <p>
-                Hyderabad has a well-developed financial and banking
-                infrastructure with a strong presence of national, private, and
-                international banks. The city offers comprehensive banking,
-                currency exchange, and digital payment services to support
-                residents, expatriates, and international businesses.
-              </p>
+          <div class="detail-content">
+            <h3>Prevention and Immunisation</h3>
 
-              <h3>Currency</h3>
-              <p>
-                The official currency of India is the
-                <strong>Indian Rupee (INR)</strong>.
-              </p>
-              <ul>
-                <li><strong>Coins:</strong> ₹1, ₹2, ₹5, ₹10</li>
-                <li>
-                  <strong>Banknotes:</strong> ₹10, ₹20, ₹50, ₹100, ₹200, ₹500,
-                  and ₹2000
-                </li>
-              </ul>
+            <h4>Health Risks</h4>
+            <p>
+              Common health risks in Hyderabad include dengue fever, malaria,
+              chikungunya, typhoid, hepatitis A & B, cholera, diarrhoeal
+              diseases, and seasonal influenza. During the monsoon season,
+              mosquito-borne illnesses increase, particularly in low-lying or
+              waterlogged areas.
+            </p>
+            <p>
+              Air quality in Hyderabad can fluctuate due to traffic congestion
+              and industrial activity, which may impact individuals with
+              asthma, COPD, or other respiratory conditions.
+            </p>
+            <p>
+              It is strongly advised to ensure that all routine vaccinations
+              are up-to-date before arrival, especially for families and
+              long-term residents.
+            </p>
 
-              <h3>Currency Exchange</h3>
-              <ul>
-                <li>
-                  Current exchange rates can be checked through newspapers,
-                  banks, authorised currency exchange counters, or online
-                  platforms.
-                </li>
-                <li>
-                  Foreign currencies can be exchanged at major hotels, airports,
-                  and government-approved money changers across Hyderabad.
-                </li>
-                <li>
-                  Authorised Forex centres are commonly found in Banjara Hills,
-                  Jubilee Hills, HITEC City, Begumpet, and Secunderabad.
-                </li>
-              </ul>
+            <h3>Recommended Vaccinations for India</h3>
+            <ul>
+              <li>
+                Ensure routine immunisations such as
+                <strong>influenza, chickenpox (varicella), polio, MMR, and
+                  DPT</strong>
+                are current for all age groups.
+              </li>
+              <li>
+                <strong>Hepatitis A:</strong> Recommended for all travellers
+                above 1 year of age. Administer at least 2 weeks before
+                travel, with a booster after 6–12 months.
+              </li>
+              <li>
+                <strong>Typhoid:</strong> Available as oral capsules (4 doses,
+                age 6+) or a single injectable dose (age 2+).
+              </li>
+              <li>
+                <strong>Polio:</strong> Adults without a booster should
+                receive one inactivated polio dose; children must be fully
+                immunised.
+              </li>
+              <li>
+                <strong>Hepatitis B:</strong> Recommended for long-term
+                visitors, individuals with close community contact, or those
+                likely to require medical care. Given as a standard 3-dose
+                series (0, 1, 6 months) or an accelerated schedule if needed.
+              </li>
+            </ul>
 
-              <h3>Credit Cards</h3>
-              <p>
-                Credit cards are widely accepted throughout Hyderabad,
-                especially in shopping malls, restaurants, hotels, supermarkets,
-                fuel stations, and online platforms.
-              </p>
-              <p>
-                Most banks issue credit cards with revolving credit, EMI
-                facilities, and cash advance options.
-              </p>
-              <p>
-                <strong>RuPay, VISA, and MasterCard</strong> are widely
-                accepted. <strong>American Express</strong> cards may have
-                limited acceptance and should be confirmed in advance.
-              </p>
-              <p>
-                <em>
-                  Note: International cards may be subject to foreign
-                  transaction fees. Please check with your issuing bank for
-                  details.
-                </em>
-              </p>
+            <h3>Medical Emergency Checklist</h3>
+            <p>
+              In a medical emergency, knowing the nearest hospital is
+              essential. Hyderabad’s traffic and expanding urban layout can
+              sometimes delay emergency response times.
+            </p>
+            <p>
+              Many expatriates prefer using private taxis or ride-hailing
+              services such as Uber or Ola for faster transport to hospitals,
+              unless the patient is immobile.
+            </p>
+            <p>
+              Always carry personal identification such as your passport,
+              visa, or Residential Permit (RP). Private hospitals may require
+              advance payment at the time of admission.
+            </p>
 
-              <h3>ATMs</h3>
-              <p>
-                Hyderabad has an extensive ATM network across residential areas,
-                commercial zones, and IT corridors.
-              </p>
-              <ul>
-                <li>Withdrawals from your own bank’s ATM are usually free</li>
-                <li>
-                  Withdrawals from other banks’ ATMs are free up to a monthly
-                  limit, after which nominal charges apply
-                </li>
-                <li>
-                  Daily withdrawal limits typically range between ₹20,000 and
-                  ₹50,000, depending on the bank
-                </li>
-                <li>
-                  Cash is still commonly used in local markets and auto
-                  rickshaws, though digital payments are rapidly increasing
-                </li>
-              </ul>
+            <h3>Expatriate-Preferred Hospitals in Hyderabad</h3>
+            <ul>
+              <li>Apollo Hospitals – Jubilee Hills</li>
+              <li>Yashoda Hospitals – Malakpet & Secunderabad</li>
+              <li>KIMS Hospitals – Kondapur</li>
+              <li>Care Hospitals – Banjara Hills & Lakdi-ka-pul</li>
+              <li>Continental Hospitals – Gachibowli</li>
+              <li>Asian Institute of Gastroenterology – Banjara Hills</li>
+              <li>MaxCure Hospitals – Ameerpet</li>
+              <li>Rainbow Children’s Hospital – Banjara Hills</li>
+            </ul>
 
-              <h3>Traveller’s Cheques</h3>
-              <p>
-                Traveller’s cheques can be purchased or encashed at major banks
-                and authorised currency exchangers in Hyderabad.
-              </p>
-              <p>
-                Commonly available currencies include
-                <strong>US Dollar and British Pound Sterling</strong>.
-              </p>
-              <p>
-                A valid passport is required when buying or encashing
-                traveller’s cheques.
-              </p>
+            <h3>Medical Facilities</h3>
+            <p>
+              Hyderabad offers high-quality private healthcare with modern
+              facilities, advanced diagnostics, and English-speaking doctors
+              across most hospitals and clinics.
+            </p>
+            <p>
+              The city has a strong network of general practitioners,
+              specialists, and multi-specialty hospitals. Private healthcare
+              is generally preferred for faster access and more personalised
+              care.
+            </p>
 
-              <h3>Opening a Bank Account in Hyderabad</h3>
-              <p>
-                Hyderabad has branches of all major public-sector,
-                private-sector, and international banks.
-              </p>
-              <p>
-                <strong>Typical Banking Hours:</strong><br />
-                Most banks operate from 10:00 – 16:00 (Monday to Friday).<br />
-                Some private banks may offer extended hours.
-              </p>
-              <p>
-                Under Indian Foreign Exchange and Income Tax regulations,
-                foreign nationals working in India are generally permitted to
-                open
-                <strong>one bank account per city</strong>.
-              </p>
+            <h3>Prescription Medications & Pharmacies</h3>
+            <p>
+              Most medications are easily available over the counter in
+              Hyderabad. If you are on regular or long-term medication, inform
+              your doctor to avoid harmful drug interactions.
+            </p>
+            <p>
+              It is advisable to keep copies of prescriptions, particularly
+              for chronic medications or controlled drugs.
+            </p>
 
-              <p>
-                Relocation consultants or HR representatives may assist with
-                opening the following account types:
-              </p>
-              <ul>
-                <li>Savings Account</li>
-                <li>Salary Account</li>
-                <li>Checking Account</li>
-                <li>Joint or Individual Accounts</li>
-              </ul>
+            <h4>Some 24-Hour Pharmacies in Hyderabad</h4>
+            <ul>
+              <li>Apollo Pharmacy – Jubilee Hills & HITEC City</li>
+              <li>Medicover Pharmacy – Gachibowli</li>
+              <li>Yashoda Hospital Pharmacy</li>
+              <li>Care Hospital Pharmacy – Banjara Hills</li>
+              <li>Rainbow Hospital Pharmacy</li>
+            </ul>
 
-              <h3>Recommended Banks in Hyderabad</h3>
-              <ul>
-                <li>HDFC Bank</li>
-                <li>ICICI Bank</li>
-                <li>State Bank of India (SBI)</li>
-                <li>Axis Bank</li>
-                <li>Kotak Mahindra Bank</li>
-                <li>Yes Bank</li>
-                <li>HSBC</li>
-                <li>Standard Chartered Bank</li>
-              </ul>
+            <h3>Emergency & Ambulance Services</h3>
+            <p><strong>Telangana State Emergency Ambulance:</strong> 108</p>
+            <p>
+              Many private hospitals also provide dedicated paid ambulance
+              services for faster response.
+            </p>
 
-              <h3>Documents Required</h3>
-              <p>
-                Documentation requirements may vary slightly by bank but
-                generally include:
-              </p>
-              <ul>
-                <li>Completed account opening form</li>
-                <li>Passport and valid visa</li>
-                <li>Employer’s letter (if employed in India)</li>
-                <li>Proof of residence (rental or lease agreement)</li>
-                <li>Passport-sized photographs</li>
-                <li>Residential Permit (if applicable)</li>
-              </ul>
-              <p>
-                Account opening usually takes
-                <strong>2 to 10 working days</strong>, subject to document
-                verification. ATM/debit cards are issued upon request.
-              </p>
+            <h3>Security Tips</h3>
+            <ul>
+              <li>
+                Use registered taxis or ride-hailing apps (Uber, Ola) instead
+                of unverified local transport.
+              </li>
+              <li>
+                Prefer gated communities with 24/7 security; independent
+                houses should employ trained security personnel.
+              </li>
+              <li>
+                Be alert to petty theft such as mobile or bag snatching in
+                crowded areas.
+              </li>
+              <li>Avoid poorly lit or isolated areas at night.</li>
+              <li>Carry minimal cash and keep valuables secured at home.</li>
+              <li>
+                Avoid keeping wallets in back pockets; use secure
+                compartments.
+              </li>
+              <li>
+                Dress modestly when visiting temples, mosques, or churches.
+              </li>
+              <li>
+                Keep photocopies or digital copies of important documents such
+                as passport, visa, and ID.
+              </li>
+              <li>
+                Exercise caution while crossing roads, as traffic rules may
+                not always be strictly enforced.
+              </li>
+            </ul>
 
-              <h3>Internet Banking Services</h3>
-              <p>
-                Most major banks in Hyderabad provide comprehensive online and
-                mobile banking services, including:
-              </p>
-              <ul>
-                <li>Balance and transaction enquiries</li>
-                <li>Domestic and international fund transfers</li>
-                <li>Utility bill payments and mobile/DTH recharges</li>
-                <li>Online tax payments</li>
-                <li>E-commerce transactions</li>
-                <li>Forex services and remittance management</li>
-              </ul>
-              <p>
-                Internet banking platforms are generally secure, user-friendly,
-                and available 24/7 through mobile apps and web portals.
-              </p>
-            </div>
+            <h3>Police</h3>
+            <p><strong>Police Emergency Number:</strong> 100</p>
+            <p><strong>Women Helpline:</strong> 1091</p>
+            <p><strong>Child Helpline:</strong> 1098</p>
           </div>
         </div>
+      </div>
 
-        <div class="detail-row">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/healthcare-pune-locatons.jpg') }}"
-              alt="Healthcare"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Healthcare</h2>
+      <div class="detail-row reverse-layout" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/schoolling-pune-locatons.jpg') }}" alt="Schooling" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Schooling Overview</h2>
 
-            <div class="detail-content">
-              <h3>Prevention and Immunisation</h3>
+          <div class="detail-content">
+            <h3>Hyderabad Schools</h3>
+            <p>
+              Education in Hyderabad is available from Kindergarten through
+              Higher Education. Early education follows the kindergarten
+              model, while primary and secondary education is governed by
+              multiple national and international education boards.
+            </p>
 
-              <h4>Health Risks</h4>
-              <p>
-                Common health risks in Hyderabad include dengue fever, malaria,
-                chikungunya, typhoid, hepatitis A & B, cholera, diarrhoeal
-                diseases, and seasonal influenza. During the monsoon season,
-                mosquito-borne illnesses increase, particularly in low-lying or
-                waterlogged areas.
-              </p>
-              <p>
-                Air quality in Hyderabad can fluctuate due to traffic congestion
-                and industrial activity, which may impact individuals with
-                asthma, COPD, or other respiratory conditions.
-              </p>
-              <p>
-                It is strongly advised to ensure that all routine vaccinations
-                are up-to-date before arrival, especially for families and
-                long-term residents.
-              </p>
+            <p>
+              The
+              <strong>Telangana State Board of Secondary Education (TSBSE)</strong>
+              conducts the SSC (Class 10) examinations, while Higher Secondary
+              education (Classes 11 and 12) prepares students for university
+              and professional courses.
+            </p>
 
-              <h3>Recommended Vaccinations for India</h3>
-              <ul>
-                <li>
-                  Ensure routine immunisations such as
-                  <strong
-                    >influenza, chickenpox (varicella), polio, MMR, and
-                    DPT</strong
-                  >
-                  are current for all age groups.
-                </li>
-                <li>
-                  <strong>Hepatitis A:</strong> Recommended for all travellers
-                  above 1 year of age. Administer at least 2 weeks before
-                  travel, with a booster after 6–12 months.
-                </li>
-                <li>
-                  <strong>Typhoid:</strong> Available as oral capsules (4 doses,
-                  age 6+) or a single injectable dose (age 2+).
-                </li>
-                <li>
-                  <strong>Polio:</strong> Adults without a booster should
-                  receive one inactivated polio dose; children must be fully
-                  immunised.
-                </li>
-                <li>
-                  <strong>Hepatitis B:</strong> Recommended for long-term
-                  visitors, individuals with close community contact, or those
-                  likely to require medical care. Given as a standard 3-dose
-                  series (0, 1, 6 months) or an accelerated schedule if needed.
-                </li>
-              </ul>
+            <p>
+              Other prominent boards present in Hyderabad include
+              <strong>
+                CBSE, CISCE (ICSE/ISC), NIOS, Cambridge (IGCSE), and the
+                International Baccalaureate (IB) </strong>.
+            </p>
 
-              <h3>Medical Emergency Checklist</h3>
-              <p>
-                In a medical emergency, knowing the nearest hospital is
-                essential. Hyderabad’s traffic and expanding urban layout can
-                sometimes delay emergency response times.
-              </p>
-              <p>
-                Many expatriates prefer using private taxis or ride-hailing
-                services such as Uber or Ola for faster transport to hospitals,
-                unless the patient is immobile.
-              </p>
-              <p>
-                Always carry personal identification such as your passport,
-                visa, or Residential Permit (RP). Private hospitals may require
-                advance payment at the time of admission.
-              </p>
+            <h4>School Categories</h4>
+            <ul>
+              <li>Government Schools (fully funded and run by the state)</li>
+              <li>Aided Schools (partially funded by the government)</li>
+              <li>
+                Unaided Private Schools (independently managed with modern
+                facilities and higher fees)
+              </li>
+            </ul>
 
-              <h3>Expatriate-Preferred Hospitals in Hyderabad</h3>
-              <ul>
-                <li>Apollo Hospitals – Jubilee Hills</li>
-                <li>Yashoda Hospitals – Malakpet & Secunderabad</li>
-                <li>KIMS Hospitals – Kondapur</li>
-                <li>Care Hospitals – Banjara Hills & Lakdi-ka-pul</li>
-                <li>Continental Hospitals – Gachibowli</li>
-                <li>Asian Institute of Gastroenterology – Banjara Hills</li>
-                <li>MaxCure Hospitals – Ameerpet</li>
-                <li>Rainbow Children’s Hospital – Banjara Hills</li>
-              </ul>
+            <p>
+              After completing secondary education, students move to Higher
+              Secondary (Grades 11 and 12) or Pre-University Courses (PUC),
+              enabling entry into colleges, universities, and professional
+              institutions. Hyderabad also hosts numerous reputed higher
+              education and research institutions.
+            </p>
 
-              <h3>Medical Facilities</h3>
-              <p>
-                Hyderabad offers high-quality private healthcare with modern
-                facilities, advanced diagnostics, and English-speaking doctors
-                across most hospitals and clinics.
-              </p>
-              <p>
-                The city has a strong network of general practitioners,
-                specialists, and multi-specialty hospitals. Private healthcare
-                is generally preferred for faster access and more personalised
-                care.
-              </p>
+            <h3>International Schools in Hyderabad</h3>
+            <p>
+              Hyderabad’s growth as a global IT and business hub has resulted
+              in a wide range of international schools catering to
+              expatriates, NRIs, and globally mobile families.
+            </p>
+            <ul>
+              <li>
+                <strong>The International School of Hyderabad (ISH):</strong>
+                IB curriculum; diverse international student community
+              </li>
+              <li>
+                <strong>Oakridge International School:</strong>
+                IB and Cambridge programs with multiple campuses
+              </li>
+              <li>
+                <strong>Chirec International School:</strong>
+                IB, Cambridge, and CBSE curricula
+              </li>
+              <li>
+                <strong>Indus International School:</strong>
+                IB World School with leadership-focused education
+              </li>
+              <li>
+                <strong>Meridian School:</strong>
+                CBSE-based international school
+              </li>
+              <li>
+                <strong>The Hyderabad International School (THIS):</strong>
+                International curriculum with strong academics
+              </li>
+            </ul>
 
-              <h3>Prescription Medications & Pharmacies</h3>
-              <p>
-                Most medications are easily available over the counter in
-                Hyderabad. If you are on regular or long-term medication, inform
-                your doctor to avoid harmful drug interactions.
-              </p>
-              <p>
-                It is advisable to keep copies of prescriptions, particularly
-                for chronic medications or controlled drugs.
-              </p>
+            <h3>Language Schools</h3>
+            <p>
+              Due to Hyderabad’s international business environment, there is
+              a growing demand for foreign language education. Several
+              institutes offer both Indian and international language
+              programs.
+            </p>
+            <ul>
+              <li>Alliance Française de Hyderabad – French</li>
+              <li>Goethe-Institut Hyderabad – German</li>
+              <li>Inlingua Hyderabad – English, German, French, Spanish</li>
+              <li>Japanese Language School, Hyderabad – Japanese</li>
+              <li>Instituto Hispania – Spanish</li>
+              <li>British Council Hyderabad – English</li>
+            </ul>
 
-              <h4>Some 24-Hour Pharmacies in Hyderabad</h4>
-              <ul>
-                <li>Apollo Pharmacy – Jubilee Hills & HITEC City</li>
-                <li>Medicover Pharmacy – Gachibowli</li>
-                <li>Yashoda Hospital Pharmacy</li>
-                <li>Care Hospital Pharmacy – Banjara Hills</li>
-                <li>Rainbow Hospital Pharmacy</li>
-              </ul>
+            <h3>School Selection Tips</h3>
+            <ul>
+              <li>
+                Seek recommendations from colleagues and expatriate
+                communities
+              </li>
+              <li>
+                Schedule school visits to observe classrooms and teacher
+                interaction
+              </li>
+              <li>
+                Check teacher–student ratios, faculty qualifications, and
+                curriculum alignment
+              </li>
+              <li>
+                Inspect safety standards, hygiene, and age-appropriate
+                infrastructure
+              </li>
+              <li>
+                Request a complete and transparent fee structure before
+                admission
+              </li>
+              <li>
+                Disclose any special learning needs during admission to ensure
+                adequate support
+              </li>
+            </ul>
 
-              <h3>Emergency & Ambulance Services</h3>
-              <p><strong>Telangana State Emergency Ambulance:</strong> 108</p>
-              <p>
-                Many private hospitals also provide dedicated paid ambulance
-                services for faster response.
-              </p>
 
-              <h3>Security Tips</h3>
-              <ul>
-                <li>
-                  Use registered taxis or ride-hailing apps (Uber, Ola) instead
-                  of unverified local transport.
-                </li>
-                <li>
-                  Prefer gated communities with 24/7 security; independent
-                  houses should employ trained security personnel.
-                </li>
-                <li>
-                  Be alert to petty theft such as mobile or bag snatching in
-                  crowded areas.
-                </li>
-                <li>Avoid poorly lit or isolated areas at night.</li>
-                <li>Carry minimal cash and keep valuables secured at home.</li>
-                <li>
-                  Avoid keeping wallets in back pockets; use secure
-                  compartments.
-                </li>
-                <li>
-                  Dress modestly when visiting temples, mosques, or churches.
-                </li>
-                <li>
-                  Keep photocopies or digital copies of important documents such
-                  as passport, visa, and ID.
-                </li>
-                <li>
-                  Exercise caution while crossing roads, as traffic rules may
-                  not always be strictly enforced.
-                </li>
-              </ul>
-
-              <h3>Police</h3>
-              <p><strong>Police Emergency Number:</strong> 100</p>
-              <p><strong>Women Helpline:</strong> 1091</p>
-              <p><strong>Child Helpline:</strong> 1098</p>
-            </div>
           </div>
         </div>
+      </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/schoolling-pune-locatons.jpg') }}"
-              alt="Schooling"
-            />
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/media-pune-locatons.png') }}" alt="Media and Mail" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Media and Mail Overview</h2>
+
+          <div class="detail-content">
+            <h3>Television</h3>
+
+            <h4>Cable and Satellite Services</h4>
+            <p>
+              When you move into your residence in Hyderabad, local cable
+              network personnel usually visit or can be contacted easily to
+              set up a new cable connection. A one-time nominal installation
+              fee is applicable.
+            </p>
+            <p>
+              Installation generally takes <strong>2–3 days</strong>.
+              Thereafter, a monthly subscription fee is payable in cash or
+              online, and your cable operator will issue a receipt for each
+              payment.
+            </p>
+            <p>
+              Cable services typically offer a wide range of popular national
+              and international channels including
+              <strong>
+                Star, Sony, ESPN, HBO, National Geographic, Discovery </strong>, along with regional channels in
+              <strong>Telugu, Urdu, and Hindi</strong>.
+            </p>
+            <p>
+              For a complete and updated channel list, it is advisable to
+              check directly with your local cable operator.
+            </p>
+
+            <p>
+              Alternatively, <strong>Direct-To-Home (DTH)</strong> satellite
+              television services are widely available across Hyderabad.
+              Popular providers include:
+            </p>
+            <ul>
+              <li>Tata Play</li>
+              <li>Dish TV</li>
+              <li>Airtel Digital TV</li>
+              <li>DD Free Dish</li>
+            </ul>
+
+            <p>
+              DTH services require a one-time setup fee covering the dish
+              antenna, receiver, and initial subscription package.
+              Installation typically takes
+              <strong>2–5 working days</strong>, depending on technician
+              availability.
+            </p>
+            <p>
+              DTH providers offer standard and HD channels in multiple
+              languages. Channel packs can be customised according to
+              preferences, and authorised dealers are available through local
+              electronics stores and online platforms such as Sulekha.
+            </p>
+
+            <h3>Radio</h3>
+            <p>
+              Hyderabad has a variety of FM and AM radio stations broadcasting
+              free of charge. Any standard radio receiver can be used to tune
+              in to news, music, and talk shows without a subscription.
+            </p>
+            <p>Popular FM stations in Hyderabad include:</p>
+            <ul>
+              <li>Radio Mirchi</li>
+              <li>Red FM</li>
+              <li>BIG FM</li>
+              <li>Radio City</li>
+              <li>All India Radio (AIR FM)</li>
+            </ul>
+            <p>
+              These stations broadcast music, entertainment programs, traffic
+              updates, and local news throughout the day.
+            </p>
+
+            <h3>Newspapers</h3>
+            <p>
+              Hyderabad offers a wide selection of daily newspapers in
+              <strong>Telugu, Urdu, and English</strong>.
+            </p>
+
+            <p><strong>Popular Telugu dailies include:</strong></p>
+            <ul>
+              <li>Eenadu</li>
+              <li>Sakshi</li>
+              <li>Andhra Jyothi</li>
+            </ul>
+
+            <p><strong>Popular English dailies include:</strong></p>
+            <ul>
+              <li>The Times of India</li>
+              <li>The Hindu</li>
+              <li>Deccan Chronicle</li>
+              <li>Business Standard</li>
+            </ul>
+
+            <p>
+              Newspapers can be subscribed to through local distributors,
+              purchased from neighbourhood stalls, or accessed via online and
+              e-paper editions.
+            </p>
+
+            <h3>Post Office Services</h3>
+            <p>
+              Post offices are conveniently located throughout Hyderabad,
+              typically close to residential areas, and provide a wide range
+              of domestic and international postal services.
+            </p>
+
+            <p><strong>Key Post Office:</strong></p>
+            <p>
+              General Post Office (GPO), Hyderabad<br />
+              Near Tank Bund, Hyderabad – 500001<br />
+              Contact: 040-2340 0156
+            </p>
+
+            <p><strong>Postal services available include:</strong></p>
+            <ul>
+              <li>General letters and parcels</li>
+              <li>Speed Post (time-bound express delivery)</li>
+              <li>Express Parcel Post</li>
+              <li>Registered Post</li>
+              <li>Business Post and Logistics Post</li>
+              <li>Money Orders and international money transfers</li>
+              <li>E-Post services</li>
+              <li>Postal Life Insurance</li>
+              <li>Philately (stamp collection)</li>
+            </ul>
+
+            <p>
+              For premium postal services such as Speed Post and EMS with
+              online tracking, the Hyderabad GPO offers value-added
+              facilities. Visit your nearest post office for exact rates,
+              service availability, and working hours.
+            </p>
           </div>
-          <div class="detail-text-box">
-            <h2>Schooling Overview</h2>
+        </div>
+      </div>
 
-            <div class="detail-content">
-              <h3>Hyderabad Schools</h3>
-              <p>
-                Education in Hyderabad is available from Kindergarten through
-                Higher Education. Early education follows the kindergarten
-                model, while primary and secondary education is governed by
-                multiple national and international education boards.
-              </p>
+      <div class="detail-row reverse-layout" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/telecommunication -pune-locatons.jpg') }}" alt="Telecommunications" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Telecommunications Overview</h2>
 
-              <p>
-                The
-                <strong
-                  >Telangana State Board of Secondary Education (TSBSE)</strong
-                >
-                conducts the SSC (Class 10) examinations, while Higher Secondary
-                education (Classes 11 and 12) prepares students for university
-                and professional courses.
-              </p>
+          <div class="detail-content">
+            <h3>Telecommunications in Hyderabad</h3>
 
-              <p>
-                Other prominent boards present in Hyderabad include
-                <strong>
-                  CBSE, CISCE (ICSE/ISC), NIOS, Cambridge (IGCSE), and the
-                  International Baccalaureate (IB) </strong
-                >.
-              </p>
+            <p>
+              Telephone and broadband services in Hyderabad are available
+              through both government-owned and private telecommunications
+              providers, offering wide coverage across residential,
+              commercial, and IT corridor areas.
+            </p>
+            <p>
+              Landline services are provided by
+              <strong>BSNL</strong> (government) and private operators such as
+              <strong>Airtel, Vi (Vodafone Idea), and Jio</strong>.
+            </p>
+            <p>
+              Installation timelines vary by provider.
+              <strong>BSNL installations typically take 7–14 days</strong>,
+              while private providers usually complete setup within
+              <strong>2–5 days</strong>.
+            </p>
 
-              <h4>School Categories</h4>
-              <ul>
-                <li>Government Schools (fully funded and run by the state)</li>
-                <li>Aided Schools (partially funded by the government)</li>
-                <li>
-                  Unaided Private Schools (independently managed with modern
-                  facilities and higher fees)
-                </li>
-              </ul>
+            <p><strong>Documents Required:</strong></p>
+            <ul>
+              <li>Completed application form</li>
+              <li>Passport-sized photographs</li>
+              <li>Proof of address</li>
+              <li>Passport or Residential Permit copy</li>
+            </ul>
 
-              <p>
-                After completing secondary education, students move to Higher
-                Secondary (Grades 11 and 12) or Pre-University Courses (PUC),
-                enabling entry into colleges, universities, and professional
-                institutions. Hyderabad also hosts numerous reputed higher
-                education and research institutions.
-              </p>
+            <p>
+              A refundable security deposit and installation charge are
+              payable at the time of application. Monthly bills are issued
+              with a clear due date and can be paid online, at service
+              provider offices, or at authorised bill payment centres.
+            </p>
+            <p>
+              For private operators, calls exceeding the deposit amount before
+              the billing cycle may result in temporary disconnection.
+            </p>
+            <p>
+              In some cases, landlords may provide a
+              <strong>pre-installed landline</strong>, in which case tenants
+              are only responsible for the monthly usage charges.
+            </p>
 
-              <h3>International Schools in Hyderabad</h3>
-              <p>
-                Hyderabad’s growth as a global IT and business hub has resulted
-                in a wide range of international schools catering to
-                expatriates, NRIs, and globally mobile families.
-              </p>
-              <ul>
-                <li>
-                  <strong>The International School of Hyderabad (ISH):</strong>
-                  IB curriculum; diverse international student community
-                </li>
-                <li>
-                  <strong>Oakridge International School:</strong>
-                  IB and Cambridge programs with multiple campuses
-                </li>
-                <li>
-                  <strong>Chirec International School:</strong>
-                  IB, Cambridge, and CBSE curricula
-                </li>
-                <li>
-                  <strong>Indus International School:</strong>
-                  IB World School with leadership-focused education
-                </li>
-                <li>
-                  <strong>Meridian School:</strong>
-                  CBSE-based international school
-                </li>
-                <li>
-                  <strong>The Hyderabad International School (THIS):</strong>
-                  International curriculum with strong academics
-                </li>
-              </ul>
+            <p>
+              <strong>International calling</strong> can be activated upon
+              request. Confirm applicable tariffs at the time of subscription.
+            </p>
 
-              <h3>Language Schools</h3>
-              <p>
-                Due to Hyderabad’s international business environment, there is
-                a growing demand for foreign language education. Several
-                institutes offer both Indian and international language
+            <h3>International Calls</h3>
+            <p>
+              All major telecom operators in Hyderabad support international
+              calling. Users should request activation of this facility and
+              verify call rates before use.
+            </p>
+            <p>
+              The international dialling prefix used in India is
+              <strong>00</strong>.
+            </p>
+
+            <h3>Public Pay Phones</h3>
+            <p>
+              Public phone booths with
+              <strong>PCO / STD / ISD</strong> facilities are now extremely
+              rare in Hyderabad. Residents are advised to rely on mobile
+              phones or landline services for communication.
+            </p>
+
+            <h3>Mobile Phone Services</h3>
+            <p>
+              Hyderabad has strong mobile network coverage with major
+              <strong>GSM service providers</strong> including
+              <strong>Jio, Airtel, Vi (Vodafone Idea), and BSNL</strong>.
+            </p>
+            <p>
+              Providers offer a wide range of
+              <strong>prepaid and postpaid plans</strong>
+              to suit different usage requirements.
+            </p>
+            <p>
+              Postpaid connections require an activation fee and refundable
+              deposit. An additional deposit may be required for
+              <strong>international roaming</strong>.
+            </p>
+            <p>
+              Prepaid SIM cards are widely available at authorised mobile
+              outlets throughout the city.
+            </p>
+            <p>
+              As per government regulations, activation of any new mobile
+              connection requires submission of a
+              <strong>valid photo ID</strong> and
+              <strong>proof of address</strong>.
+            </p>
+
+            <h3>Internet Services</h3>
+            <p>
+              Broadband and high-speed internet services in Hyderabad are
+              provided by multiple operators, including:
+            </p>
+            <ul>
+              <li>Airtel Xstream Fiber</li>
+              <li>JioFiber</li>
+              <li>ACT Fibernet</li>
+              <li>BSNL Broadband / Bharat Fiber</li>
+              <li>YOU Broadband (Vodafone-owned)</li>
+              <li>Hathway / GTPL and local ISPs</li>
+            </ul>
+
+            <p>
+              Internet connections are primarily delivered via
+              <strong>fiber-optic networks</strong>, offering high-speed and
+              stable connectivity suitable for streaming, video conferencing,
+              and remote work.
+            </p>
+            <p>
+              Residents commonly recommend
+              <strong>JioFiber</strong> for consistent speeds across central
+              and suburban areas, and <strong>Airtel</strong> for reliable
+              performance in residential localities and office use.
+            </p>
+            <p>
+              Before finalising a connection, it is advisable to check
+              <strong>area-specific coverage</strong> and service availability
+              with the chosen provider.
+            </p>
+
+            <p>
+              Hyderabad continues to see steady growth in telecom subscribers.
+              Recent expansion of <strong>5G services</strong>, particularly
+              by Airtel and Jio, is expected to further enhance mobile and
+              broadband connectivity across the city.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/transportation-pune-locatons.jpg') }}" alt="Transport" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Transport Overview</h2>
+
+          <div class="detail-content">
+            <h3>Public Transportation in Hyderabad</h3>
+
+            <p>
+              Hyderabad offers a comprehensive mix of public and private
+              transportation options suitable for residents, professionals,
+              and expatriates. The city is well connected through app-based
+              cabs, auto rickshaws, buses, and a modern metro rail network.
+            </p>
+            <p>
+              For expatriates and business travellers, app-based ride-hailing
+              services such as <strong>Ola, Uber, and Rapido</strong> are
+              widely preferred due to reliability, GPS tracking, and cashless
+              payment options.
+            </p>
+
+            <h3>Cabs / Ride-Hailing Services</h3>
+            <p>
+              Ola and Uber operate extensively across Hyderabad and offer
+              multiple vehicle categories ranging from economy to premium
+              options. Rapido is commonly used for short-distance bike rides,
+              especially in congested areas.
+            </p>
+            <p>
+              Navigation apps like <strong>Google Maps</strong> are highly
+              effective in Hyderabad for identifying optimal routes and
+              estimating travel time.
+            </p>
+
+            <h4>Safety Tips</h4>
+            <ul>
+              <li>Always verify the vehicle number before boarding</li>
+              <li>
+                Share trip details with a trusted contact when travelling late
+              </li>
+              <li>Check belongings before exiting the cab</li>
+              <li>Tipping is optional and not mandatory</li>
+            </ul>
+
+            <h3>Auto Rickshaws</h3>
+            <p>
+              Metered auto rickshaws are easily available throughout Hyderabad
+              and are convenient for short-distance travel.
+            </p>
+            <p>
+              Passengers should insist on using the meter and avoid paying
+              more than the indicated fare. Many auto rickshaws operate on
+              <strong>CNG</strong>, making them a relatively eco-friendly
+              option.
+            </p>
+
+            <h3>Buses</h3>
+            <p>
+              Public bus services in Hyderabad are primarily operated by the
+              <strong>
+                Telangana State Road Transport Corporation (TSRTC) </strong>.
+            </p>
+            <p>
+              TSRTC runs hundreds of routes connecting central Hyderabad with
+              suburbs, IT corridors, and nearby towns. Private operators
+              complement these services, particularly on high-demand routes.
+            </p>
+            <p>
+              Bus fares are affordable, typically starting from
+              <strong>₹5–₹10</strong> depending on distance. While peak-hour
+              congestion can occur, buses remain a cost-effective commuting
+              option.
+            </p>
+
+            <h3>Metro</h3>
+            <p>
+              The <strong>Hyderabad Metro</strong>, operational since 2017, is
+              one of the largest metro rail networks in India.
+            </p>
+            <ul>
+              <li>Miyapur – LB Nagar</li>
+              <li>JBS Parade Ground – Nagole</li>
+              <li>Ameerpet – Secunderabad</li>
+            </ul>
+            <p>
+              The metro network spans over <strong>72 km</strong> with
+              <strong>58 stations</strong> and handles an average daily
+              ridership of approximately <strong>500,000 passengers</strong>.
+            </p>
+            <p>
+              Phase-2 expansion is underway to improve connectivity to IT
+              hubs, airport areas, and expanding suburbs.
+            </p>
+
+            <h3>Airport</h3>
+            <p>
+              <strong>Name:</strong> Rajiv Gandhi International Airport
+              (RGIA)<br />
+              <strong>Location:</strong> Shamshabad, approximately 25 km from
+              the city centre
+            </p>
+
+            <p><strong>Connectivity:</strong></p>
+            <ul>
+              <li>App-based taxis (Ola, Uber)</li>
+              <li>Pre-paid taxi counters at the airport</li>
+              <li>Private shuttle and cab services</li>
+            </ul>
+
+            <p>
+              Travel time from central Hyderabad to the airport typically
+              ranges between
+              <strong>30–45 minutes</strong>, depending on traffic conditions.
+            </p>
+            <p>
+              An <strong>Airport Metro Line</strong> is currently under
+              construction and will provide direct rail connectivity between
+              the city and the airport in the future.
+            </p>
+
+            <h3>Future Transport Planning</h3>
+            <p>
+              The Greater Hyderabad Municipal Corporation (GHMC) and Telangana
+              State Industrial Infrastructure Corporation (TSIIC) are
+              implementing a
+              <strong>Comprehensive Mobility Plan (CMP)</strong>.
+            </p>
+            <p>
+              The plan focuses on integrating metro rail, buses, regional
+              rail, and last-mile connectivity solutions to reduce congestion
+              and promote sustainable urban transport.
+            </p>
+            <p>
+              Special emphasis is placed on connecting key residential zones,
+              commercial districts, and IT hubs while modernising public
+              transport infrastructure across the city.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-row reverse-layout" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/HHG-pune-locatons.jpg') }}" alt="HHG Shipment Overview" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>HHG Shipment Overview</h2>
+
+          <div class="detail-content">
+            <h3>Household Goods Shipment – Hyderabad</h3>
+
+            <p>
+              Indian nationals and foreign nationals, including persons of
+              Indian origin, transferring their residence to Hyderabad or
+              arriving in India on employment are permitted to import personal
+              effects and household goods into India
+              <strong>duty-free</strong>, subject to specific eligibility
+              conditions and customs regulations.
+            </p>
+
+            <h3>Eligibility & Visa Requirements</h3>
+            <p>
+              For <strong>Indian nationals</strong>, the following criteria
+              must be met:
+            </p>
+            <ul>
+              <li>
+                Must have lived overseas for at least
+                <strong>two years</strong> and be transferring residence to
+                India
+              </li>
+              <li>
+                Must not have visited India for more than
+                <strong>180 days</strong> in the preceding two years
+              </li>
+            </ul>
+
+            <p>
+              For <strong>foreign nationals</strong>, the following conditions
+              apply:
+            </p>
+            <ul>
+              <li>
+                Must hold a valid <strong>Work / Employment Visa</strong> with
+                a minimum validity of <strong>one year</strong>
+              </li>
+              <li>
+                Mandatory registration with the
+                <strong>Foreigners Regional Registration Office (FRRO)</strong>
+                and issuance of a <strong>Residential Permit</strong>
+              </li>
+              <li>
+                The <strong>original passport</strong> must be presented at
+                the time of customs clearance
+              </li>
+            </ul>
+
+            <h3>Shipment Timelines</h3>
+            <ul>
+              <li>
+                <strong>Air shipments:</strong> Must be shipped within
+                <strong>15 days</strong> of the owner’s arrival in India
+              </li>
+              <li>
+                <strong>Sea shipments:</strong> Must be shipped within
+                <strong>30 days</strong> of the owner’s arrival
+              </li>
+              <li>
+                <strong>Cars:</strong> Can be shipped within
+                <strong>six months</strong> of arrival in India
+              </li>
+            </ul>
+
+            <p>
+              Shipments delayed beyond the above timelines may be considered
+              for customs clearance only on a
+              <strong>case-by-case basis</strong>, subject to customs
+              approval.
+            </p>
+            <p>
+              It is essential that the owner arrives in India
+              <strong>before the shipment</strong>. Failure to do so may
+              result in significant
+              <strong>demurrage or container detention charges</strong>.
+            </p>
+
+            <p>
+              Shipments bound for Hyderabad are generally cleared at
+              <strong>Hyderabad Airport</strong> (air cargo) or
+              <strong>Mumbai Port (JNPT)</strong> for sea cargo, followed by
+              inland transportation to Hyderabad.
+            </p>
+
+            <p>
+              The earlier requirement of a compulsory one-year stay in India
+              after availing
+              <strong>Transfer of Residence (TR)</strong> benefits has been
+              removed. Importers may leave India after claiming TR
+              concessions.
+            </p>
+
+            <h3>Household Goods – Duty Structure</h3>
+
+            <h4>Duty-Free Imports</h4>
+            <p>
+              Old and used personal effects and household goods are permitted
+              duty-free, provided they have been used by the shipper and the
+              individual holds a valid <strong>one-year visa</strong>.
+            </p>
+            <p><strong>Examples include:</strong></p>
+            <ul>
+              <li>Clothes and personal linen</li>
+              <li>Books and personal documents</li>
+              <li>Kitchenware and utensils</li>
+              <li>Furniture</li>
+              <li>Small household appliances (mixer, juicer, iron, etc.)</li>
+            </ul>
+
+            <h4>Concessional Duty at 15%</h4>
+            <p>
+              The following items are allowed at a
+              <strong>concessional duty rate of 15%</strong> for
+              <strong>one unit of each item</strong>, subject to a combined
+              value limit of <strong>₹5,00,000 (approx. USD 10,000)</strong>,
+              regardless of usage:
+            </p>
+            <ul>
+              <li>Television (TV)</li>
+              <li>DVD Player</li>
+              <li>Video Home Theatre System</li>
+              <li>Dishwasher</li>
+              <li>Music System</li>
+              <li>Air Conditioner</li>
+              <li>Deep Freezer</li>
+              <li>Microwave Oven</li>
+              <li>Video Camera</li>
+              <li>Word Processor</li>
+              <li>Fax Machine</li>
+              <li>Portable Photocopier</li>
+            </ul>
+
+            <h4>Duty-Free Appliances</h4>
+            <ul>
+              <li>Laptop or Desktop Computer</li>
+              <li>Refrigerator (up to 300 litres)</li>
+              <li>Washing Machine</li>
+              <li>Cooking Range</li>
+              <li>VCR / VCD Player</li>
+            </ul>
+
+            <p>
+              The concessional duty rate of <strong>15%</strong> applies only
+              to the <strong>first unit</strong> of each eligible item.
+            </p>
+            <p>
+              If additional units are imported or if the combined value of
+              appliances exceeds <strong>₹5,00,000</strong>, a higher duty
+              rate of <strong>35%</strong> will be charged on the excess units
+              or value.
+            </p>
+
+            <h3>Alcohol & Restricted Items</h3>
+            <p>
+              Import duties on
+              <strong>alcoholic beverages, wines, and spirits</strong>
+              are extremely high in India, typically around
+              <strong>200% of the value assessed by customs</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/Expatriate-pune-locatons.jpg') }}" alt="Expatriate Life Overview" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Expatriate Life Overview</h2>
+
+          <div class="detail-content">
+            <h3>Expatriate Groups</h3>
+            <p>
+              Hyderabad has a growing and welcoming expatriate community,
+              supported by several formal and informal groups that help
+              newcomers settle into city life.
+            </p>
+            <p>
+              One of the most active global networks is the
+              <strong>InterNations – Hyderabad Chapter</strong>, which hosts
+              regular meetups, social evenings, coffee mornings, and
+              interest-based gatherings. These events are ideal for
+              networking, making friends, and sharing practical advice.
+            </p>
+            <p>
+              Another popular platform is
+              <strong>Meetup – Expats in Hyderabad</strong>, an open group
+              where members organize casual get-togethers such as coffee
+              chats, movie outings, cultural walks, and informal social
+              activities.
+            </p>
+            <p>
+              Online communities also play an important role. The
+              <strong>“Hyderabad Expat Circle”</strong> on Reddit features
+              weekly discussion threads where expatriates and locals exchange
+              recommendations, seek companions for outings, and discuss
+              everyday challenges of living in the city.
+            </p>
+            <p>
+              These communities provide a friendly environment for expatriates
+              looking to build social connections, explore the city, and
+              integrate smoothly into Hyderabad’s diverse culture.
+            </p>
+
+            <h3>Entertainment & Leisure</h3>
+            <p>
+              Hyderabad offers a rich mix of modern entertainment and cultural
+              leisure activities. From upscale clubs and shopping malls to
+              science museums and heritage venues, the city caters to
+              families, professionals, and social groups alike.
+            </p>
+            <p>
+              Whether you enjoy spending time at social clubs, exploring
+              shopping and dining destinations, or attending cultural
+              performances, Hyderabad offers a well-rounded lifestyle beyond
+              work.
+            </p>
+
+            <h3>Clubs & Social Centers</h3>
+            <ul>
+              <li>
+                <strong>Hyderabad Golf Club:</strong>
+                A prestigious club offering golf courses, swimming pool, gym,
+                tennis courts, and fine dining facilities.
+              </li>
+              <li>
+                <strong>Secunderabad Club:</strong>
+                One of the oldest recreational clubs in the city, known for
+                cultural, social, and festival events.
+              </li>
+              <li>
+                <strong>Lal Bahadur Shastri Stadium Club & modern activity
+                  clubs:</strong>
+                Equipped with bowling alleys, snooker tables, gyms,
+                mini-theatres, and gaming zones for families and groups.
+              </li>
+            </ul>
+
+            <h3>Shopping Malls with Entertainment</h3>
+            <ul>
+              <li>
+                <strong>Inorbit Mall (HITEC City):</strong>
+                Premium shopping mall with international brands, PVR
+                multiplex, and family-friendly spaces.
+              </li>
+              <li>
+                <strong>Forum Sujana Mall:</strong>
+                Features Cinepolis cinema, global fashion outlets, and diverse
+                dining options.
+              </li>
+              <li>
+                <strong>GVK One:</strong>
+                Located near Jubilee Hills, combining retail shopping,
+                restaurants, and a multi-screen PVR cinema.
+              </li>
+              <li>
+                <strong>City Centre Mall:</strong>
+                Centrally located mall with fashion stores, gaming zones, and
+                entertainment outlets.
+              </li>
+            </ul>
+
+            <h3>Science & Cultural Spaces</h3>
+            <p>
+              Hyderabad is home to several educational and cultural venues
+              that are popular with families and students.
+            </p>
+            <ul>
+              <li>
+                <strong>Birla Planetarium & Science Museum:</strong>
+                Interactive science exhibits, astronomy shows, and educational
                 programs.
-              </p>
-              <ul>
-                <li>Alliance Française de Hyderabad – French</li>
-                <li>Goethe-Institut Hyderabad – German</li>
-                <li>Inlingua Hyderabad – English, German, French, Spanish</li>
-                <li>Japanese Language School, Hyderabad – Japanese</li>
-                <li>Instituto Hispania – Spanish</li>
-                <li>British Council Hyderabad – English</li>
-              </ul>
-
-              <h3>School Selection Tips</h3>
-              <ul>
-                <li>
-                  Seek recommendations from colleagues and expatriate
-                  communities
-                </li>
-                <li>
-                  Schedule school visits to observe classrooms and teacher
-                  interaction
-                </li>
-                <li>
-                  Check teacher–student ratios, faculty qualifications, and
-                  curriculum alignment
-                </li>
-                <li>
-                  Inspect safety standards, hygiene, and age-appropriate
-                  infrastructure
-                </li>
-                <li>
-                  Request a complete and transparent fee structure before
-                  admission
-                </li>
-                <li>
-                  Disclose any special learning needs during admission to ensure
-                  adequate support
-                </li>
-              </ul>
-
-              <h3>Utilities Overview</h3>
-
-              <h4>Electricity Supply & Charges</h4>
-              <p>
-                Electricity in Hyderabad is supplied by
-                <strong>
-                  Telangana State Southern Power Distribution Company Limited
-                  (TSSPDCL) </strong
-                >. Charges are based on slab-wise consumption.
-              </p>
-              <ul>
-                <li>Due dates are clearly mentioned on monthly bills</li>
-                <li>Late payments may result in power disconnection</li>
-                <li>
-                  Bills can be paid online or at nearby TSSPDCL customer service
-                  centers
-                </li>
-              </ul>
-
-              <h4>Electricity Bill Payment Options</h4>
-              <ul>
-                <li>TSSPDCL official website and mobile app</li>
-                <li>Payment apps such as Paytm, PhonePe, Google Pay</li>
-                <li>Local electricity department offices</li>
-              </ul>
-
-              <h3>Voltage & Plug Standards</h3>
-              <ul>
-                <li>Standard Voltage: 240 Volts</li>
-                <li>Frequency: 50 Hertz (Hz)</li>
-                <li>Plug Types: Type C, D, and M</li>
-              </ul>
-
-              <h3>Voltage Converters & Transformers</h3>
-
-              <h4>Resistor-Network Converters</h4>
-              <ul>
-                <li>Wattage: 50 – 1600W</li>
-                <li>Suitable for hair dryers and irons (short-term use)</li>
-                <li>Not recommended for sensitive electronics</li>
-              </ul>
-
-              <h4>Transformers</h4>
-              <ul>
-                <li>Wattage: 50 – 100W</li>
-                <li>
-                  Ideal for continuous use with laptops, cameras, and chargers
-                </li>
-                <li>Heavier but provide stable voltage</li>
-              </ul>
-
-              <h4>Combination Converters</h4>
-              <ul>
-                <li>Offer both resistor and transformer modes</li>
-                <li>Suitable for multiple appliance types</li>
-                <li>Recommended for long-term foreign residents</li>
-              </ul>
-
-              <h3>Water Supply</h3>
-              <p>
-                Independent houses receive monthly water bills from the
-                <strong>
-                  Greater Hyderabad Municipal Corporation (GHMC) Water Supply
-                  Department </strong
-                >.
-              </p>
-              <ul>
-                <li>Payment via GHMC official portal</li>
-                <li>Payment at designated GHMC water bill counters</li>
-                <li>Mobile payment apps</li>
-              </ul>
-
-              <h3>Garbage Disposal</h3>
-              <p>
-                Door-to-door garbage collection is available in most areas of
-                Hyderabad, managed by the GHMC. Gated communities may follow a
-                fixed collection schedule.
-              </p>
-
-              <h3>Gas Supply (Bottled LPG)</h3>
-              <p>
-                Bottled LPG cylinders are supplied by government-authorised
-                agencies such as:
-              </p>
-              <ul>
-                <li>HP Gas</li>
-                <li>Bharat Gas</li>
-                <li>Indane Gas</li>
-              </ul>
-              <p>
-                <strong>Cost:</strong> ₹350 – ₹900 per cylinder (market or
-                subsidised rate). A refundable deposit and address proof are
-                required for a new connection.
-              </p>
-
-              <h3>Pest Control</h3>
-              <p>
-                Hyderabad’s tropical climate can attract mosquitoes,
-                cockroaches, flies, and rodents. Periodic pest control is
-                recommended for hygiene and health.
-              </p>
-              <ul>
-                <li>General pest control</li>
-                <li>Anti-termite treatment</li>
-                <li>Mosquito control services</li>
-              </ul>
-              <p>
-                <strong>Recommended Frequency:</strong> Once every 3–6 months.
-                Ensure chemicals used are WHO-approved, especially for homes
-                with children or pets.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/media-pune-locatons.jpg') }}"
-              alt="Media and Mail"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Media and Mail Overview</h2>
-
-            <div class="detail-content">
-              <h3>Television</h3>
-
-              <h4>Cable and Satellite Services</h4>
-              <p>
-                When you move into your residence in Hyderabad, local cable
-                network personnel usually visit or can be contacted easily to
-                set up a new cable connection. A one-time nominal installation
-                fee is applicable.
-              </p>
-              <p>
-                Installation generally takes <strong>2–3 days</strong>.
-                Thereafter, a monthly subscription fee is payable in cash or
-                online, and your cable operator will issue a receipt for each
-                payment.
-              </p>
-              <p>
-                Cable services typically offer a wide range of popular national
-                and international channels including
-                <strong>
-                  Star, Sony, ESPN, HBO, National Geographic, Discovery </strong
-                >, along with regional channels in
-                <strong>Telugu, Urdu, and Hindi</strong>.
-              </p>
-              <p>
-                For a complete and updated channel list, it is advisable to
-                check directly with your local cable operator.
-              </p>
-
-              <p>
-                Alternatively, <strong>Direct-To-Home (DTH)</strong> satellite
-                television services are widely available across Hyderabad.
-                Popular providers include:
-              </p>
-              <ul>
-                <li>Tata Play</li>
-                <li>Dish TV</li>
-                <li>Airtel Digital TV</li>
-                <li>DD Free Dish</li>
-              </ul>
-
-              <p>
-                DTH services require a one-time setup fee covering the dish
-                antenna, receiver, and initial subscription package.
-                Installation typically takes
-                <strong>2–5 working days</strong>, depending on technician
-                availability.
-              </p>
-              <p>
-                DTH providers offer standard and HD channels in multiple
-                languages. Channel packs can be customised according to
-                preferences, and authorised dealers are available through local
-                electronics stores and online platforms such as Sulekha.
-              </p>
-
-              <h3>Radio</h3>
-              <p>
-                Hyderabad has a variety of FM and AM radio stations broadcasting
-                free of charge. Any standard radio receiver can be used to tune
-                in to news, music, and talk shows without a subscription.
-              </p>
-              <p>Popular FM stations in Hyderabad include:</p>
-              <ul>
-                <li>Radio Mirchi</li>
-                <li>Red FM</li>
-                <li>BIG FM</li>
-                <li>Radio City</li>
-                <li>All India Radio (AIR FM)</li>
-              </ul>
-              <p>
-                These stations broadcast music, entertainment programs, traffic
-                updates, and local news throughout the day.
-              </p>
-
-              <h3>Newspapers</h3>
-              <p>
-                Hyderabad offers a wide selection of daily newspapers in
-                <strong>Telugu, Urdu, and English</strong>.
-              </p>
-
-              <p><strong>Popular Telugu dailies include:</strong></p>
-              <ul>
-                <li>Eenadu</li>
-                <li>Sakshi</li>
-                <li>Andhra Jyothi</li>
-              </ul>
-
-              <p><strong>Popular English dailies include:</strong></p>
-              <ul>
-                <li>The Times of India</li>
-                <li>The Hindu</li>
-                <li>Deccan Chronicle</li>
-                <li>Business Standard</li>
-              </ul>
-
-              <p>
-                Newspapers can be subscribed to through local distributors,
-                purchased from neighbourhood stalls, or accessed via online and
-                e-paper editions.
-              </p>
-
-              <h3>Post Office Services</h3>
-              <p>
-                Post offices are conveniently located throughout Hyderabad,
-                typically close to residential areas, and provide a wide range
-                of domestic and international postal services.
-              </p>
-
-              <p><strong>Key Post Office:</strong></p>
-              <p>
-                General Post Office (GPO), Hyderabad<br />
-                Near Tank Bund, Hyderabad – 500001<br />
-                Contact: 040-2340 0156
-              </p>
-
-              <p><strong>Postal services available include:</strong></p>
-              <ul>
-                <li>General letters and parcels</li>
-                <li>Speed Post (time-bound express delivery)</li>
-                <li>Express Parcel Post</li>
-                <li>Registered Post</li>
-                <li>Business Post and Logistics Post</li>
-                <li>Money Orders and international money transfers</li>
-                <li>E-Post services</li>
-                <li>Postal Life Insurance</li>
-                <li>Philately (stamp collection)</li>
-              </ul>
-
-              <p>
-                For premium postal services such as Speed Post and EMS with
-                online tracking, the Hyderabad GPO offers value-added
-                facilities. Visit your nearest post office for exact rates,
-                service availability, and working hours.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/telecommunication -pune-locatons.jpg') }}"
-              alt="Telecommunications"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Telecommunications Overview</h2>
-
-            <div class="detail-content">
-              <h3>Telecommunications in Hyderabad</h3>
-
-              <p>
-                Telephone and broadband services in Hyderabad are available
-                through both government-owned and private telecommunications
-                providers, offering wide coverage across residential,
-                commercial, and IT corridor areas.
-              </p>
-              <p>
-                Landline services are provided by
-                <strong>BSNL</strong> (government) and private operators such as
-                <strong>Airtel, Vi (Vodafone Idea), and Jio</strong>.
-              </p>
-              <p>
-                Installation timelines vary by provider.
-                <strong>BSNL installations typically take 7–14 days</strong>,
-                while private providers usually complete setup within
-                <strong>2–5 days</strong>.
-              </p>
-
-              <p><strong>Documents Required:</strong></p>
-              <ul>
-                <li>Completed application form</li>
-                <li>Passport-sized photographs</li>
-                <li>Proof of address</li>
-                <li>Passport or Residential Permit copy</li>
-              </ul>
-
-              <p>
-                A refundable security deposit and installation charge are
-                payable at the time of application. Monthly bills are issued
-                with a clear due date and can be paid online, at service
-                provider offices, or at authorised bill payment centres.
-              </p>
-              <p>
-                For private operators, calls exceeding the deposit amount before
-                the billing cycle may result in temporary disconnection.
-              </p>
-              <p>
-                In some cases, landlords may provide a
-                <strong>pre-installed landline</strong>, in which case tenants
-                are only responsible for the monthly usage charges.
-              </p>
-
-              <p>
-                <strong>International calling</strong> can be activated upon
-                request. Confirm applicable tariffs at the time of subscription.
-              </p>
-
-              <h3>International Calls</h3>
-              <p>
-                All major telecom operators in Hyderabad support international
-                calling. Users should request activation of this facility and
-                verify call rates before use.
-              </p>
-              <p>
-                The international dialling prefix used in India is
-                <strong>00</strong>.
-              </p>
-
-              <h3>Public Pay Phones</h3>
-              <p>
-                Public phone booths with
-                <strong>PCO / STD / ISD</strong> facilities are now extremely
-                rare in Hyderabad. Residents are advised to rely on mobile
-                phones or landline services for communication.
-              </p>
-
-              <h3>Mobile Phone Services</h3>
-              <p>
-                Hyderabad has strong mobile network coverage with major
-                <strong>GSM service providers</strong> including
-                <strong>Jio, Airtel, Vi (Vodafone Idea), and BSNL</strong>.
-              </p>
-              <p>
-                Providers offer a wide range of
-                <strong>prepaid and postpaid plans</strong>
-                to suit different usage requirements.
-              </p>
-              <p>
-                Postpaid connections require an activation fee and refundable
-                deposit. An additional deposit may be required for
-                <strong>international roaming</strong>.
-              </p>
-              <p>
-                Prepaid SIM cards are widely available at authorised mobile
-                outlets throughout the city.
-              </p>
-              <p>
-                As per government regulations, activation of any new mobile
-                connection requires submission of a
-                <strong>valid photo ID</strong> and
-                <strong>proof of address</strong>.
-              </p>
-
-              <h3>Internet Services</h3>
-              <p>
-                Broadband and high-speed internet services in Hyderabad are
-                provided by multiple operators, including:
-              </p>
-              <ul>
-                <li>Airtel Xstream Fiber</li>
-                <li>JioFiber</li>
-                <li>ACT Fibernet</li>
-                <li>BSNL Broadband / Bharat Fiber</li>
-                <li>YOU Broadband (Vodafone-owned)</li>
-                <li>Hathway / GTPL and local ISPs</li>
-              </ul>
-
-              <p>
-                Internet connections are primarily delivered via
-                <strong>fiber-optic networks</strong>, offering high-speed and
-                stable connectivity suitable for streaming, video conferencing,
-                and remote work.
-              </p>
-              <p>
-                Residents commonly recommend
-                <strong>JioFiber</strong> for consistent speeds across central
-                and suburban areas, and <strong>Airtel</strong> for reliable
-                performance in residential localities and office use.
-              </p>
-              <p>
-                Before finalising a connection, it is advisable to check
-                <strong>area-specific coverage</strong> and service availability
-                with the chosen provider.
-              </p>
-
-              <p>
-                Hyderabad continues to see steady growth in telecom subscribers.
-                Recent expansion of <strong>5G services</strong>, particularly
-                by Airtel and Jio, is expected to further enhance mobile and
-                broadband connectivity across the city.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/transportation-pune-locatons.jpg') }}"
-              alt="Transport"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Transport Overview</h2>
-
-            <div class="detail-content">
-              <h3>Public Transportation in Hyderabad</h3>
-
-              <p>
-                Hyderabad offers a comprehensive mix of public and private
-                transportation options suitable for residents, professionals,
-                and expatriates. The city is well connected through app-based
-                cabs, auto rickshaws, buses, and a modern metro rail network.
-              </p>
-              <p>
-                For expatriates and business travellers, app-based ride-hailing
-                services such as <strong>Ola, Uber, and Rapido</strong> are
-                widely preferred due to reliability, GPS tracking, and cashless
-                payment options.
-              </p>
-
-              <h3>Cabs / Ride-Hailing Services</h3>
-              <p>
-                Ola and Uber operate extensively across Hyderabad and offer
-                multiple vehicle categories ranging from economy to premium
-                options. Rapido is commonly used for short-distance bike rides,
-                especially in congested areas.
-              </p>
-              <p>
-                Navigation apps like <strong>Google Maps</strong> are highly
-                effective in Hyderabad for identifying optimal routes and
-                estimating travel time.
-              </p>
-
-              <h4>Safety Tips</h4>
-              <ul>
-                <li>Always verify the vehicle number before boarding</li>
-                <li>
-                  Share trip details with a trusted contact when travelling late
-                </li>
-                <li>Check belongings before exiting the cab</li>
-                <li>Tipping is optional and not mandatory</li>
-              </ul>
-
-              <h3>Auto Rickshaws</h3>
-              <p>
-                Metered auto rickshaws are easily available throughout Hyderabad
-                and are convenient for short-distance travel.
-              </p>
-              <p>
-                Passengers should insist on using the meter and avoid paying
-                more than the indicated fare. Many auto rickshaws operate on
-                <strong>CNG</strong>, making them a relatively eco-friendly
-                option.
-              </p>
-
-              <h3>Buses</h3>
-              <p>
-                Public bus services in Hyderabad are primarily operated by the
-                <strong>
-                  Telangana State Road Transport Corporation (TSRTC) </strong
-                >.
-              </p>
-              <p>
-                TSRTC runs hundreds of routes connecting central Hyderabad with
-                suburbs, IT corridors, and nearby towns. Private operators
-                complement these services, particularly on high-demand routes.
-              </p>
-              <p>
-                Bus fares are affordable, typically starting from
-                <strong>₹5–₹10</strong> depending on distance. While peak-hour
-                congestion can occur, buses remain a cost-effective commuting
-                option.
-              </p>
-
-              <h3>Metro</h3>
-              <p>
-                The <strong>Hyderabad Metro</strong>, operational since 2017, is
-                one of the largest metro rail networks in India.
-              </p>
-              <ul>
-                <li>Miyapur – LB Nagar</li>
-                <li>JBS Parade Ground – Nagole</li>
-                <li>Ameerpet – Secunderabad</li>
-              </ul>
-              <p>
-                The metro network spans over <strong>72 km</strong> with
-                <strong>58 stations</strong> and handles an average daily
-                ridership of approximately <strong>500,000 passengers</strong>.
-              </p>
-              <p>
-                Phase-2 expansion is underway to improve connectivity to IT
-                hubs, airport areas, and expanding suburbs.
-              </p>
-
-              <h3>Airport</h3>
-              <p>
-                <strong>Name:</strong> Rajiv Gandhi International Airport
-                (RGIA)<br />
-                <strong>Location:</strong> Shamshabad, approximately 25 km from
-                the city centre
-              </p>
-
-              <p><strong>Connectivity:</strong></p>
-              <ul>
-                <li>App-based taxis (Ola, Uber)</li>
-                <li>Pre-paid taxi counters at the airport</li>
-                <li>Private shuttle and cab services</li>
-              </ul>
-
-              <p>
-                Travel time from central Hyderabad to the airport typically
-                ranges between
-                <strong>30–45 minutes</strong>, depending on traffic conditions.
-              </p>
-              <p>
-                An <strong>Airport Metro Line</strong> is currently under
-                construction and will provide direct rail connectivity between
-                the city and the airport in the future.
-              </p>
-
-              <h3>Future Transport Planning</h3>
-              <p>
-                The Greater Hyderabad Municipal Corporation (GHMC) and Telangana
-                State Industrial Infrastructure Corporation (TSIIC) are
-                implementing a
-                <strong>Comprehensive Mobility Plan (CMP)</strong>.
-              </p>
-              <p>
-                The plan focuses on integrating metro rail, buses, regional
-                rail, and last-mile connectivity solutions to reduce congestion
-                and promote sustainable urban transport.
-              </p>
-              <p>
-                Special emphasis is placed on connecting key residential zones,
-                commercial districts, and IT hubs while modernising public
-                transport infrastructure across the city.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/HHG-pune-locatons.jpg') }}"
-              alt="HHG Shipment Overview"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>HHG Shipment Overview</h2>
-
-            <div class="detail-content">
-              <h3>Household Goods Shipment – Hyderabad</h3>
-
-              <p>
-                Indian nationals and foreign nationals, including persons of
-                Indian origin, transferring their residence to Hyderabad or
-                arriving in India on employment are permitted to import personal
-                effects and household goods into India
-                <strong>duty-free</strong>, subject to specific eligibility
-                conditions and customs regulations.
-              </p>
-
-              <h3>Eligibility & Visa Requirements</h3>
-              <p>
-                For <strong>Indian nationals</strong>, the following criteria
-                must be met:
-              </p>
-              <ul>
-                <li>
-                  Must have lived overseas for at least
-                  <strong>two years</strong> and be transferring residence to
-                  India
-                </li>
-                <li>
-                  Must not have visited India for more than
-                  <strong>180 days</strong> in the preceding two years
-                </li>
-              </ul>
-
-              <p>
-                For <strong>foreign nationals</strong>, the following conditions
-                apply:
-              </p>
-              <ul>
-                <li>
-                  Must hold a valid <strong>Work / Employment Visa</strong> with
-                  a minimum validity of <strong>one year</strong>
-                </li>
-                <li>
-                  Mandatory registration with the
-                  <strong
-                    >Foreigners Regional Registration Office (FRRO)</strong
-                  >
-                  and issuance of a <strong>Residential Permit</strong>
-                </li>
-                <li>
-                  The <strong>original passport</strong> must be presented at
-                  the time of customs clearance
-                </li>
-              </ul>
-
-              <h3>Shipment Timelines</h3>
-              <ul>
-                <li>
-                  <strong>Air shipments:</strong> Must be shipped within
-                  <strong>15 days</strong> of the owner’s arrival in India
-                </li>
-                <li>
-                  <strong>Sea shipments:</strong> Must be shipped within
-                  <strong>30 days</strong> of the owner’s arrival
-                </li>
-                <li>
-                  <strong>Cars:</strong> Can be shipped within
-                  <strong>six months</strong> of arrival in India
-                </li>
-              </ul>
-
-              <p>
-                Shipments delayed beyond the above timelines may be considered
-                for customs clearance only on a
-                <strong>case-by-case basis</strong>, subject to customs
-                approval.
-              </p>
-              <p>
-                It is essential that the owner arrives in India
-                <strong>before the shipment</strong>. Failure to do so may
-                result in significant
-                <strong>demurrage or container detention charges</strong>.
-              </p>
-
-              <p>
-                Shipments bound for Hyderabad are generally cleared at
-                <strong>Hyderabad Airport</strong> (air cargo) or
-                <strong>Mumbai Port (JNPT)</strong> for sea cargo, followed by
-                inland transportation to Hyderabad.
-              </p>
-
-              <p>
-                The earlier requirement of a compulsory one-year stay in India
-                after availing
-                <strong>Transfer of Residence (TR)</strong> benefits has been
-                removed. Importers may leave India after claiming TR
-                concessions.
-              </p>
-
-              <h3>Household Goods – Duty Structure</h3>
-
-              <h4>Duty-Free Imports</h4>
-              <p>
-                Old and used personal effects and household goods are permitted
-                duty-free, provided they have been used by the shipper and the
-                individual holds a valid <strong>one-year visa</strong>.
-              </p>
-              <p><strong>Examples include:</strong></p>
-              <ul>
-                <li>Clothes and personal linen</li>
-                <li>Books and personal documents</li>
-                <li>Kitchenware and utensils</li>
-                <li>Furniture</li>
-                <li>Small household appliances (mixer, juicer, iron, etc.)</li>
-              </ul>
-
-              <h4>Concessional Duty at 15%</h4>
-              <p>
-                The following items are allowed at a
-                <strong>concessional duty rate of 15%</strong> for
-                <strong>one unit of each item</strong>, subject to a combined
-                value limit of <strong>₹5,00,000 (approx. USD 10,000)</strong>,
-                regardless of usage:
-              </p>
-              <ul>
-                <li>Television (TV)</li>
-                <li>DVD Player</li>
-                <li>Video Home Theatre System</li>
-                <li>Dishwasher</li>
-                <li>Music System</li>
-                <li>Air Conditioner</li>
-                <li>Deep Freezer</li>
-                <li>Microwave Oven</li>
-                <li>Video Camera</li>
-                <li>Word Processor</li>
-                <li>Fax Machine</li>
-                <li>Portable Photocopier</li>
-              </ul>
-
-              <h4>Duty-Free Appliances</h4>
-              <ul>
-                <li>Laptop or Desktop Computer</li>
-                <li>Refrigerator (up to 300 litres)</li>
-                <li>Washing Machine</li>
-                <li>Cooking Range</li>
-                <li>VCR / VCD Player</li>
-              </ul>
-
-              <p>
-                The concessional duty rate of <strong>15%</strong> applies only
-                to the <strong>first unit</strong> of each eligible item.
-              </p>
-              <p>
-                If additional units are imported or if the combined value of
-                appliances exceeds <strong>₹5,00,000</strong>, a higher duty
-                rate of <strong>35%</strong> will be charged on the excess units
-                or value.
-              </p>
-
-              <h3>Alcohol & Restricted Items</h3>
-              <p>
-                Import duties on
-                <strong>alcoholic beverages, wines, and spirits</strong>
-                are extremely high in India, typically around
-                <strong>200% of the value assessed by customs</strong>.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/Expatriate-pune-locatons.jpg') }}"
-              alt="Expatriate Life Overview"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Expatriate Life Overview</h2>
-
-            <div class="detail-content">
-              <h3>Expatriate Groups</h3>
-              <p>
-                Hyderabad has a growing and welcoming expatriate community,
-                supported by several formal and informal groups that help
-                newcomers settle into city life.
-              </p>
-              <p>
-                One of the most active global networks is the
-                <strong>InterNations – Hyderabad Chapter</strong>, which hosts
-                regular meetups, social evenings, coffee mornings, and
-                interest-based gatherings. These events are ideal for
-                networking, making friends, and sharing practical advice.
-              </p>
-              <p>
-                Another popular platform is
-                <strong>Meetup – Expats in Hyderabad</strong>, an open group
-                where members organize casual get-togethers such as coffee
-                chats, movie outings, cultural walks, and informal social
-                activities.
-              </p>
-              <p>
-                Online communities also play an important role. The
-                <strong>“Hyderabad Expat Circle”</strong> on Reddit features
-                weekly discussion threads where expatriates and locals exchange
-                recommendations, seek companions for outings, and discuss
-                everyday challenges of living in the city.
-              </p>
-              <p>
-                These communities provide a friendly environment for expatriates
-                looking to build social connections, explore the city, and
-                integrate smoothly into Hyderabad’s diverse culture.
-              </p>
-
-              <h3>Entertainment & Leisure</h3>
-              <p>
-                Hyderabad offers a rich mix of modern entertainment and cultural
-                leisure activities. From upscale clubs and shopping malls to
-                science museums and heritage venues, the city caters to
-                families, professionals, and social groups alike.
-              </p>
-              <p>
-                Whether you enjoy spending time at social clubs, exploring
-                shopping and dining destinations, or attending cultural
-                performances, Hyderabad offers a well-rounded lifestyle beyond
-                work.
-              </p>
-
-              <h3>Clubs & Social Centers</h3>
-              <ul>
-                <li>
-                  <strong>Hyderabad Golf Club:</strong>
-                  A prestigious club offering golf courses, swimming pool, gym,
-                  tennis courts, and fine dining facilities.
-                </li>
-                <li>
-                  <strong>Secunderabad Club:</strong>
-                  One of the oldest recreational clubs in the city, known for
-                  cultural, social, and festival events.
-                </li>
-                <li>
-                  <strong
-                    >Lal Bahadur Shastri Stadium Club & modern activity
-                    clubs:</strong
-                  >
-                  Equipped with bowling alleys, snooker tables, gyms,
-                  mini-theatres, and gaming zones for families and groups.
-                </li>
-              </ul>
-
-              <h3>Shopping Malls with Entertainment</h3>
-              <ul>
-                <li>
-                  <strong>Inorbit Mall (HITEC City):</strong>
-                  Premium shopping mall with international brands, PVR
-                  multiplex, and family-friendly spaces.
-                </li>
-                <li>
-                  <strong>Forum Sujana Mall:</strong>
-                  Features Cinepolis cinema, global fashion outlets, and diverse
-                  dining options.
-                </li>
-                <li>
-                  <strong>GVK One:</strong>
-                  Located near Jubilee Hills, combining retail shopping,
-                  restaurants, and a multi-screen PVR cinema.
-                </li>
-                <li>
-                  <strong>City Centre Mall:</strong>
-                  Centrally located mall with fashion stores, gaming zones, and
-                  entertainment outlets.
-                </li>
-              </ul>
-
-              <h3>Science & Cultural Spaces</h3>
-              <p>
-                Hyderabad is home to several educational and cultural venues
-                that are popular with families and students.
-              </p>
-              <ul>
-                <li>
-                  <strong>Birla Planetarium & Science Museum:</strong>
-                  Interactive science exhibits, astronomy shows, and educational
-                  programs.
-                </li>
-                <li>
-                  <strong>Shilpakala Vedika:</strong>
-                  A prominent venue for art exhibitions, conferences, and
-                  cultural performances.
-                </li>
-              </ul>
-
-              <h3>Auditoriums & Performing Arts</h3>
-              <ul>
-                <li>
-                  <strong>Shilpakala Vedika Auditorium:</strong>
-                  Modern auditorium hosting concerts, theatre, and classical
-                  dance performances.
-                </li>
-                <li>
-                  <strong>L. B. Stadium & Ravindra Bharathi:</strong>
-                  Functional venues frequently used for cultural programs, music
-                  events, and public gatherings.
-                </li>
-              </ul>
-
-              <h3>Community & Cultural Clubs</h3>
-              <ul>
-                <li>
-                  <strong>The Phoenix Club:</strong>
-                  Hosts creative workshops, cultural evenings, and social
-                  meetups.
-                </li>
-                <li>
-                  <strong>Women’s Creative Circles:</strong>
-                  Local collectives organizing talks, workshops, and
-                  performances focused on arts, literature, and social themes.
-                </li>
-              </ul>
-
-              <h3>Community & Hobby-Based Groups</h3>
-              <p>
-                Hyderabad has an active grassroots community scene, with many
-                hobby-based groups organised through social media, Reddit, and
-                Meetup platforms.
-              </p>
-              <ul>
-                <li>Film screening clubs and cultural film societies</li>
-                <li>Food walks and heritage walking tours</li>
-                <li>Urban sketching and photography groups</li>
-                <li>Book clubs, music communities, and live gig groups</li>
-                <li>Dog-walking groups and pet enthusiast meetups</li>
-              </ul>
-              <p>
-                These interest-based groups provide excellent opportunities for
-                expatriates to connect with like-minded individuals and
-                experience the city beyond traditional tourist attractions.
-              </p>
-
-              <h3>Local Insights & Testimonials</h3>
-              <p>
-                <em>
-                  “Looking for friends or a group to explore Hyderabad’s
-                  cultural and social scene? This is the perfect place to
-                  connect.”
-                </em>
-              </p>
-              <p>
-                <em>
-                  “For film screenings and niche cultural events, groups like
-                  Hyderabad Film Club and special screenings at Prasad’s IMAX
-                  are worth checking out.”
-                </em>
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
-            <img
-              src="{{ asset('assets/images/shopping-pune-locatons.jpg') }}"
-              alt="Shopping"
-            />
-          </div>
-          <div class="detail-text-box">
-            <h2>Shopping Overview</h2>
-
-            <div class="detail-content">
-              <p>
-                Shopping in Hyderabad is a rich and diverse experience, blending
-                centuries-old bazaars with modern malls and global retail
-                brands. Known for its heritage, craftsmanship, and vibrant
-                street life, the city caters equally to bargain hunters, culture
-                enthusiasts, and luxury shoppers.
-              </p>
-              <p>
-                As a historic trading center and a modern IT metropolis,
-                Hyderabad offers everything from traditional pearls, bangles,
-                and textiles to international fashion, electronics, and
-                lifestyle products. Whether you prefer lively street markets or
-                air-conditioned malls, the city has something for every taste
-                and budget.
-              </p>
-              <p>
-                Shopping districts in Hyderabad range from heritage markets
-                clustered around the Old City to contemporary retail hubs in
-                western Hyderabad.
-              </p>
-
-              <h3>Traditional Markets & Street Shopping</h3>
-
-              <h4>Laad Bazaar / Charminar Area</h4>
-              <p>
-                One of Hyderabad’s most iconic markets, Laad Bazaar is famous
-                for its lacquer bangles, bridal wear, pearls, zari work, and
-                traditional textiles. Dating back to the Qutb Shahi and Nizam
-                eras, this bustling market is a living heritage zone. Bargaining
-                is essential, and prices can be surprisingly low once
-                negotiated. The area also offers rich street food and is best
-                visited in the late afternoon or evening.
-              </p>
-
-              <h4>Charminar & Old City Bazaars</h4>
-              <p>
-                The streets surrounding Charminar offer a sensory shopping
-                experience filled with textiles, jewelry, spices, perfumes,
-                souvenirs, and local snacks. This area is ideal for authentic
-                cultural shopping, traditional crafts, and Hyderabad’s famous
-                pearl trade.
-              </p>
-
-              <h4>Begum Bazaar</h4>
-              <p>
-                One of the oldest and largest wholesale markets in Hyderabad,
-                Begum Bazaar is known for spices, dry fruits, incense, copper
-                and steel utensils, and puja items. It is ideal for stocking
-                household essentials at wholesale prices and offers a strong
-                local character with plenty of bargaining opportunities.
-              </p>
-
-              <h4>Koti / Sultan Bazaar</h4>
-              <p>
-                A lively and budget-friendly market popular with students and
-                young shoppers, offering trendy clothing, silver jewelry,
-                cosmetics, handbags, stationery, books, and fabrics. It’s a
-                great spot for quick fashion finds and affordable shopping.
-              </p>
-
-              <h4>Shilparamam (HITEC City)</h4>
-              <p>
-                A cultural crafts village showcasing handmade textiles, tribal
-                jewelry, terracotta items, brass décor, woodwork, and folk art.
-                Shilparamam regularly hosts seasonal fairs, cultural
-                performances, and craft exhibitions—making it a pleasant mix of
-                shopping, entertainment, and cultural exploration.
-              </p>
-
-              <h4>Moazzam Jahi / Flower & General Bazaars</h4>
-              <p>
-                Traditional local markets offering flowers, fruits, and daily
-                essentials in heritage surroundings. These markets are excellent
-                for experiencing everyday local life, casual street shopping,
-                photography, and sampling quick local snacks.
-              </p>
-
-              <h3>Shopping Malls & Modern Retail</h3>
-
-              <h4>Inorbit Mall, Madhapur</h4>
-              <p>
-                A large and well-known mall in Hyderabad’s IT hub, featuring
-                international fashion brands, beauty stores, children’s outlets,
-                a multiplex cinema, gaming zones, and a wide range of dining
-                options. Easily accessible by metro and suitable for families
-                and professionals alike.
-              </p>
-
-              <h4>Lulu Mall, Kukatpally</h4>
-              <p>
-                A popular modern shopping destination offering a broad mix of
-                Indian and international brands, electronics, and a large food
-                court. Ideal for casual shopping and relaxed dining in a
-                spacious environment.
-              </p>
-
-              <h4>GVK One, Banjara Hills</h4>
-              <p>
-                An upscale mall known for premium brands, elegant interiors with
-                a central aquarium, and entertainment options such as INOX
-                cinemas and gaming arcades. Appeals to fashion-forward shoppers
-                and families seeking a luxury experience.
-              </p>
-
-              <h4>City Center Mall, Banjara Hills</h4>
-              <p>
-                A family-friendly mall with multiple floors of retail outlets,
-                specialty stores, gaming zones, and diverse dining options. Its
-                central location and metro connectivity make it convenient for
-                frequent visits.
-              </p>
-
-              <h4>Hyderabad Central, Punjagutta</h4>
-              <p>
-                A five-storey retail complex offering fashion, accessories,
-                jewelry, footwear, a multiplex cinema, and regular promotional
-                events. Well-connected by metro and ideal for combining shopping
-                and entertainment.
-              </p>
-
-              <h4>Nexus Hyderabad Mall, Kukatpally</h4>
-              <p>
-                A large retail and entertainment complex near major residential
-                and commercial areas. It features a wide brand mix, hypermarket,
-                family entertainment centers such as Smaaash, and attractions
-                suitable for full-day family outings.
-              </p>
-
-              <p>
-                Hyderabad’s shopping scene seamlessly combines heritage markets
-                and modern retail spaces, giving residents and expatriates the
-                flexibility to choose between traditional craftsmanship,
-                everyday essentials, and contemporary global brands—all within
-                one dynamic city.
-              </p>
-            </div>
+              </li>
+              <li>
+                <strong>Shilpakala Vedika:</strong>
+                A prominent venue for art exhibitions, conferences, and
+                cultural performances.
+              </li>
+            </ul>
+
+            <h3>Auditoriums & Performing Arts</h3>
+            <ul>
+              <li>
+                <strong>Shilpakala Vedika Auditorium:</strong>
+                Modern auditorium hosting concerts, theatre, and classical
+                dance performances.
+              </li>
+              <li>
+                <strong>L. B. Stadium & Ravindra Bharathi:</strong>
+                Functional venues frequently used for cultural programs, music
+                events, and public gatherings.
+              </li>
+            </ul>
+
+            <h3>Community & Cultural Clubs</h3>
+            <ul>
+              <li>
+                <strong>The Phoenix Club:</strong>
+                Hosts creative workshops, cultural evenings, and social
+                meetups.
+              </li>
+              <li>
+                <strong>Women’s Creative Circles:</strong>
+                Local collectives organizing talks, workshops, and
+                performances focused on arts, literature, and social themes.
+              </li>
+            </ul>
+
+            <h3>Community & Hobby-Based Groups</h3>
+            <p>
+              Hyderabad has an active grassroots community scene, with many
+              hobby-based groups organised through social media, Reddit, and
+              Meetup platforms.
+            </p>
+            <ul>
+              <li>Film screening clubs and cultural film societies</li>
+              <li>Food walks and heritage walking tours</li>
+              <li>Urban sketching and photography groups</li>
+              <li>Book clubs, music communities, and live gig groups</li>
+              <li>Dog-walking groups and pet enthusiast meetups</li>
+            </ul>
+            <p>
+              These interest-based groups provide excellent opportunities for
+              expatriates to connect with like-minded individuals and
+              experience the city beyond traditional tourist attractions.
+            </p>
+
+            <h3>Local Insights & Testimonials</h3>
+            <p>
+              <em>
+                “Looking for friends or a group to explore Hyderabad’s
+                cultural and social scene? This is the perfect place to
+                connect.”
+              </em>
+            </p>
+            <p>
+              <em>
+                “For film screenings and niche cultural events, groups like
+                Hyderabad Film Club and special screenings at Prasad’s IMAX
+                are worth checking out.”
+              </em>
+            </p>
           </div>
         </div>
       </div>
-    </section>
+
+      <div class="detail-row reverse-layout" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/shopping-pune-locatons.jpg') }}" alt="Shopping" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Shopping Overview</h2>
+
+          <div class="detail-content">
+            <p>
+              Shopping in Hyderabad is a rich and diverse experience, blending
+              centuries-old bazaars with modern malls and global retail
+              brands. Known for its heritage, craftsmanship, and vibrant
+              street life, the city caters equally to bargain hunters, culture
+              enthusiasts, and luxury shoppers.
+            </p>
+            <p>
+              As a historic trading center and a modern IT metropolis,
+              Hyderabad offers everything from traditional pearls, bangles,
+              and textiles to international fashion, electronics, and
+              lifestyle products. Whether you prefer lively street markets or
+              air-conditioned malls, the city has something for every taste
+              and budget.
+            </p>
+            <p>
+              Shopping districts in Hyderabad range from heritage markets
+              clustered around the Old City to contemporary retail hubs in
+              western Hyderabad.
+            </p>
+
+            <h3>Traditional Markets & Street Shopping</h3>
+
+            <h4>Laad Bazaar / Charminar Area</h4>
+            <p>
+              One of Hyderabad’s most iconic markets, Laad Bazaar is famous
+              for its lacquer bangles, bridal wear, pearls, zari work, and
+              traditional textiles. Dating back to the Qutb Shahi and Nizam
+              eras, this bustling market is a living heritage zone. Bargaining
+              is essential, and prices can be surprisingly low once
+              negotiated. The area also offers rich street food and is best
+              visited in the late afternoon or evening.
+            </p>
+
+            <h4>Charminar & Old City Bazaars</h4>
+            <p>
+              The streets surrounding Charminar offer a sensory shopping
+              experience filled with textiles, jewelry, spices, perfumes,
+              souvenirs, and local snacks. This area is ideal for authentic
+              cultural shopping, traditional crafts, and Hyderabad’s famous
+              pearl trade.
+            </p>
+
+            <h4>Begum Bazaar</h4>
+            <p>
+              One of the oldest and largest wholesale markets in Hyderabad,
+              Begum Bazaar is known for spices, dry fruits, incense, copper
+              and steel utensils, and puja items. It is ideal for stocking
+              household essentials at wholesale prices and offers a strong
+              local character with plenty of bargaining opportunities.
+            </p>
+
+            <h4>Koti / Sultan Bazaar</h4>
+            <p>
+              A lively and budget-friendly market popular with students and
+              young shoppers, offering trendy clothing, silver jewelry,
+              cosmetics, handbags, stationery, books, and fabrics. It’s a
+              great spot for quick fashion finds and affordable shopping.
+            </p>
+
+            <h4>Shilparamam (HITEC City)</h4>
+            <p>
+              A cultural crafts village showcasing handmade textiles, tribal
+              jewelry, terracotta items, brass décor, woodwork, and folk art.
+              Shilparamam regularly hosts seasonal fairs, cultural
+              performances, and craft exhibitions—making it a pleasant mix of
+              shopping, entertainment, and cultural exploration.
+            </p>
+
+            <h4>Moazzam Jahi / Flower & General Bazaars</h4>
+            <p>
+              Traditional local markets offering flowers, fruits, and daily
+              essentials in heritage surroundings. These markets are excellent
+              for experiencing everyday local life, casual street shopping,
+              photography, and sampling quick local snacks.
+            </p>
+
+            <h3>Shopping Malls & Modern Retail</h3>
+
+            <h4>Inorbit Mall, Madhapur</h4>
+            <p>
+              A large and well-known mall in Hyderabad’s IT hub, featuring
+              international fashion brands, beauty stores, children’s outlets,
+              a multiplex cinema, gaming zones, and a wide range of dining
+              options. Easily accessible by metro and suitable for families
+              and professionals alike.
+            </p>
+
+            <h4>Lulu Mall, Kukatpally</h4>
+            <p>
+              A popular modern shopping destination offering a broad mix of
+              Indian and international brands, electronics, and a large food
+              court. Ideal for casual shopping and relaxed dining in a
+              spacious environment.
+            </p>
+
+            <h4>GVK One, Banjara Hills</h4>
+            <p>
+              An upscale mall known for premium brands, elegant interiors with
+              a central aquarium, and entertainment options such as INOX
+              cinemas and gaming arcades. Appeals to fashion-forward shoppers
+              and families seeking a luxury experience.
+            </p>
+
+            <h4>City Center Mall, Banjara Hills</h4>
+            <p>
+              A family-friendly mall with multiple floors of retail outlets,
+              specialty stores, gaming zones, and diverse dining options. Its
+              central location and metro connectivity make it convenient for
+              frequent visits.
+            </p>
+
+            <h4>Hyderabad Central, Punjagutta</h4>
+            <p>
+              A five-storey retail complex offering fashion, accessories,
+              jewelry, footwear, a multiplex cinema, and regular promotional
+              events. Well-connected by metro and ideal for combining shopping
+              and entertainment.
+            </p>
+
+            <h4>Nexus Hyderabad Mall, Kukatpally</h4>
+            <p>
+              A large retail and entertainment complex near major residential
+              and commercial areas. It features a wide brand mix, hypermarket,
+              family entertainment centers such as Smaaash, and attractions
+              suitable for full-day family outings.
+            </p>
+
+            <p>
+              Hyderabad’s shopping scene seamlessly combines heritage markets
+              and modern retail spaces, giving residents and expatriates the
+              flexibility to choose between traditional craftsmanship,
+              everyday essentials, and contemporary global brands—all within
+              one dynamic city.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-row" data-aos="fade-up">
+        <div class="detail-image" data-aos="fade-right">
+          <img src="{{ asset('assets/images/utilities.png') }}" alt="Utilities Overview Hyderabad" />
+        </div>
+        <div class="detail-text-box" data-aos="fade-left">
+          <h2>Utilities Overview</h2>
+          <div class="detail-content">
+            <h3>Electricity Supply & Charges</h3>
+            <p>
+              Electricity in Hyderabad is supplied by
+              <strong>
+                Telangana State Southern Power Distribution Company Limited
+                (TSSPDCL)
+              </strong>. Charges are based on slab-wise consumption.
+            </p>
+            <ul>
+              <li>Due dates are clearly mentioned on monthly bills</li>
+              <li>Late payments may result in power disconnection</li>
+              <li>
+                Bills can be paid online or at nearby TSSPDCL customer service
+                centers
+              </li>
+            </ul>
+
+            <h4>Electricity Bill Payment Options</h4>
+            <ul>
+              <li>TSSPDCL official website and mobile app</li>
+              <li>Payment apps such as Paytm, PhonePe, Google Pay</li>
+              <li>Local electricity department offices</li>
+            </ul>
+
+            <h3>Voltage & Plug Standards</h3>
+            <ul>
+              <li>Standard Voltage: 240 Volts</li>
+              <li>Frequency: 50 Hertz (Hz)</li>
+              <li>Plug Types: Type C, D, and M</li>
+            </ul>
+
+            <h3>Voltage Converters & Transformers</h3>
+
+            <h4>Resistor-Network Converters</h4>
+            <ul>
+              <li>Wattage: 50 – 1600W</li>
+              <li>Suitable for hair dryers and irons (short-term use)</li>
+              <li>Not recommended for sensitive electronics</li>
+            </ul>
+
+            <h4>Transformers</h4>
+            <ul>
+              <li>Wattage: 50 – 100W</li>
+              <li>
+                Ideal for continuous use with laptops, cameras, and chargers
+              </li>
+              <li>Heavier but provide stable voltage</li>
+            </ul>
+
+            <h4>Combination Converters</h4>
+            <ul>
+              <li>Offer both resistor and transformer modes</li>
+              <li>Suitable for multiple appliance types</li>
+              <li>Recommended for long-term foreign residents</li>
+            </ul>
+
+            <h3>Water Supply</h3>
+            <p>
+              Independent houses receive monthly water bills from the
+              <strong>
+                Greater Hyderabad Municipal Corporation (GHMC) Water Supply
+                Department
+              </strong>.
+            </p>
+            <ul>
+              <li>Payment via GHMC official portal</li>
+              <li>Payment at designated GHMC water bill counters</li>
+              <li>Mobile payment apps</li>
+            </ul>
+
+            <h3>Garbage Disposal</h3>
+            <p>
+              Door-to-door garbage collection is available in most areas of
+              Hyderabad, managed by the GHMC. Gated communities may follow a
+              fixed collection schedule.
+            </p>
+
+            <h3>Gas Supply (Bottled LPG)</h3>
+            <p>
+              Bottled LPG cylinders are supplied by government-authorised
+              agencies such as:
+            </p>
+            <ul>
+              <li>HP Gas</li>
+              <li>Bharat Gas</li>
+              <li>Indane Gas</li>
+            </ul>
+            <p>
+              <strong>Cost:</strong> ₹350 – ₹900 per cylinder (market or
+              subsidised rate). A refundable deposit and address proof are
+              required for a new connection.
+            </p>
+
+            <h3>Pest Control</h3>
+            <p>
+              Hyderabad’s tropical climate can attract mosquitoes,
+              cockroaches, flies, and rodents. Periodic pest control is
+              recommended for hygiene and health.
+            </p>
+            <ul>
+              <li>General pest control</li>
+              <li>Anti-termite treatment</li>
+              <li>Mosquito control services</li>
+            </ul>
+            <p>
+              <strong>Recommended Frequency:</strong> Once every 3–6 months.
+              Ensure chemicals used are WHO-approved, especially for homes
+              with children or pets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
 @endsection

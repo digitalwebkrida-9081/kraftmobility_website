@@ -17,6 +17,10 @@ Route::view('/about-us', 'about-us')->name('about');
 Route::view('/blog', 'blog')->name('blog');
 Route::view('/contact-us', 'contact-us')->name('contact');
 Route::view('/login', 'login')->name('login');
+Route::view('/privacy-policy', 'privacy-policy')->name('privacy');
+Route::view('/terms-and-conditions', 'terms-and-conditions')->name('terms');
+Route::view('/website-disclaimer', 'website-disclaimer')->name('disclaimer');
+Route::view('/cookie-policy', 'cookie-policy')->name('cookie_policy');
 
 Route::post('/contact', [\App\Http\Controllers\ContactController::class, 'store'])->name('contact.store');
 

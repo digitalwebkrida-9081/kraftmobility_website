@@ -17,7 +17,7 @@
 
       <!-- <div class="hero-overlay"></div> -->
 
-      <!-- <div class="hero-content">
+      <!-- <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
         <h1>ABOUT US</h1>
       </div> -->
     </section>
@@ -41,8 +41,8 @@
 
     <section class="destination-details immigration-layout">
       <div class="details-container">
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/immigration-1.jpg') }}"
               alt="Canada PR Immigration"
@@ -119,8 +119,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/immigration-2.jpg') }}"
               alt="Australia Skilled Migration"
@@ -190,8 +190,8 @@
           </div>
         </div>
 
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/immigration-3.jpg') }}"
               alt="Germany Opportunity Card"
@@ -258,8 +258,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/immigration-4.png') }}"
               alt="Why Choose Kraft Mobility"

@@ -8,7 +8,7 @@
 
     <div class="hero-overlay"></div>
 
-    <div class="hero-content">
+    <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
       <h1>Build Your Global Future with Kraft Mobility</h1>
 
       <p class="hero-services">
@@ -29,13 +29,13 @@
   </section>
 
     <section class="location-section">
-      <div class="location-header">
+      <div class="location-header" data-aos="fade-down">
         <h2 class="location-title">LOCATION</h2>
         <p class="location-subtitle">Global Reach, Local Expertise</p>
       </div>
       <div class="location-grid">
         <a href="{{ route('locations.mumbai') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/home-mumbai-location.png') }}"
@@ -46,7 +46,7 @@
           </div>
         </a>
         <a href="{{ route('locations.bengaluru') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/bengluru-home-location.png') }}"
@@ -57,7 +57,7 @@
           </div>
         </a>
         <a href="{{ route('locations.pune') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img src="{{ asset('assets/images/pune-home-location.png') }}" alt="Pune Icon" />
             </div>
@@ -65,7 +65,7 @@
           </div>
         </a>
         <a href="{{ route('locations.chennai') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/chennai-home-location.png') }}"
@@ -76,7 +76,7 @@
           </div>
         </a>
         <a href="{{ route('locations.hydrabad') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/hydrabad-home-location.png') }}"
@@ -87,7 +87,7 @@
           </div>
         </a>
         <a href="{{ route('locations.delhi') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/delhi-home-location.png') }}"
@@ -98,7 +98,7 @@
           </div>
         </a>
         <a href="{{ route('locations.ahmedabad') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/ahmedabad-home-location.png') }}"
@@ -109,7 +109,7 @@
           </div>
         </a>
         <a href="{{ route('locations.kolakata') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/kolakata-home-location.png') }}"
@@ -120,7 +120,7 @@
           </div>
         </a>
         <a href="{{ route('locations.guwahati') }}">
-          <div class="city-card">
+          <div class="city-card" data-aos="fade-up">
             <div class="city-icon">
               <img
                 src="{{ asset('assets/images/guwahati-location-icon.png') }}"
@@ -134,13 +134,13 @@
     </section>
 
   <section class="services-section">
-    <div class="services-header">
+    <div class="services-header" data-aos="fade-down">
       <h2 class="services-title">SERVICES</h2>
       <p class="services-subtitle">Your Needs, Our Expertise</p>
     </div>
 
     <div class="services-grid">
-      <div class="service-card">
+      <div class="service-card" data-aos="fade-up">
         <div class="card-image">
           <img src="{{ asset('assets/images/service-home-1.jpg') }}" alt="Schengen Visa" />
         </div>
@@ -154,7 +154,7 @@
         </div>
       </div>
 
-      <div class="service-card">
+      <div class="service-card" data-aos="fade-up">
         <div class="card-image">
           <img src="{{ asset('assets/images/service-home-2.jpg') }}" alt="Global Relocation" />
         </div>
@@ -167,7 +167,7 @@
         </div>
       </div>
 
-      <div class="service-card">
+      <div class="service-card" data-aos="fade-up">
         <div class="card-image">
           <img src="{{ asset('assets/images/service-home-3.jpg') }}" alt="Business Visa" />
         </div>
@@ -179,7 +179,7 @@
         </div>
       </div>
 
-      <div class="service-card">
+      <div class="service-card" data-aos="fade-up">
         <div class="card-image">
           <img src="{{ asset('assets/images/service-home-4.jpg') }}" alt="Documentation Support" />
         </div>
@@ -205,11 +205,11 @@
     </div>
 
     <div class="why-choose-container">
-      <div class="why-image-wrapper">
+      <div class="why-image-wrapper" data-aos="fade-right">
         <img src="{{ asset('assets/images/why-choose-home.png') }}" alt="Why Choose Kraft Mobility" class="why-img" />
       </div>
 
-      <div class="why-content">
+      <div class="why-content" data-aos="fade-left">
         <h2 class="why-title">WHY CHOOSE KRAFT MOBILITY?</h2>
         <p class="why-subtitle">We Make Global Relocation Hassle-Free</p>
 
@@ -251,7 +251,7 @@
 
   <section class="about-home-section">
     <div class="about-home-container">
-      <div class="about-text-content">
+      <div class="about-text-content" data-aos="fade-right">
         <h2 class="about-title">ABOUT KRAFT MOBILITY</h2>
 
         <div class="about-subtitle">
@@ -291,7 +291,7 @@
         </ul>
       </div>
 
-      <div class="about-image-wrapper">
+      <div class="about-image-wrapper" data-aos="fade-left">
         <img src="{{ asset('assets/images/about-us-home.jpg') }}" alt="About Kraft Mobility" class="about-img" />
       </div>
     </div>
@@ -301,7 +301,7 @@
     <h2 class="faq-title">FAQs</h2>
 
     <div class="faq-container">
-      <div class="faq-item">
+      <div class="faq-item" data-aos="fade-up">
         <button class="faq-question">
           <span>Which visas do you help with?</span>
           <span class="faq-icon">+</span>
@@ -315,7 +315,7 @@
         </div>
       </div>
 
-      <div class="faq-item">
+      <div class="faq-item" data-aos="fade-up">
         <button class="faq-question">
           <span>Do you provide end-to-end documentation?</span>
           <span class="faq-icon">+</span>
@@ -329,7 +329,7 @@
         </div>
       </div>
 
-      <div class="faq-item">
+      <div class="faq-item" data-aos="fade-up">
         <button class="faq-question">
           <span>How do I start?</span>
           <span class="faq-icon">+</span>
@@ -346,19 +346,20 @@
   </section>
 
     <section class="journey-section" id="contact-form">
-  <div class="journey-header">
+  <div class="journey-header" data-aos="fade-down">
     <h2>Start Your Journey, with us</h2>
     <p>Simplifying Transitions, Empowering New Beginnings</p>
   </div>
 
   <div class="journey-form-container">
-    @if(session('success'))
-        <div class="alert alert-success" style="color: green; margin-bottom: 20px;">
-            {{ session('success') }}
-        </div>
-    @endif
-    <form class="journey-form" action="{{ route('contact.store') }}" method="POST">
+    <form class="journey-form" data-aos="fade-up" data-aos-delay="200" action="{{ route('contact.store') }}" method="POST" id="contact-form">
       @csrf
+      
+      @if(session('success'))
+          <div class="alert alert-success" style="background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; padding: 15px; border-radius: 8px; margin-bottom: 25px; font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 500; text-align: center;">
+              {{ session('success') }}
+          </div>
+      @endif
       <div class="form-grid">
         <div class="form-group">
           <label>First Name</label>
@@ -388,15 +389,11 @@
             </div>
 
             <div class="dropdown-list" id="journey-phone-list">
-              <div class="dropdown-item" onclick="selectJourneyPhone('in', '+91'); setJourneyCode('+91')">
-                <img src="https://flagcdn.com/w40/in.png" class="flag-icon"> India (+91)
+              @foreach(config('countries') as $country)
+              <div class="dropdown-item" onclick="selectJourneyPhone('{{ $country['code'] }}', '{{ $country['dial'] }}'); setJourneyCode('{{ $country['dial'] }}')">
+                <img src="https://flagcdn.com/w40/{{ $country['code'] }}.png" class="flag-icon"> {{ $country['name'] }} ({{ $country['dial'] }})
               </div>
-              <div class="dropdown-item" onclick="selectJourneyPhone('us', '+1'); setJourneyCode('+1')">
-                <img src="https://flagcdn.com/w40/us.png" class="flag-icon"> USA (+1)
-              </div>
-              <div class="dropdown-item" onclick="selectJourneyPhone('gb', '+44'); setJourneyCode('+44')">
-                <img src="https://flagcdn.com/w40/gb.png" class="flag-icon"> UK (+44)
-              </div>
+              @endforeach
             </div>
 
             <input type="tel" name="phone" id="journey-phone-input" placeholder="Enter Your Contact" value="{{ old('phone') }}" />
@@ -432,15 +429,11 @@
             </div>
 
             <div class="dropdown-list" id="journey-country-list">
-              <div class="dropdown-item" onclick="selectJourneyCountry('in', 'India')">
-                <img src="https://flagcdn.com/w40/in.png" class="flag-icon"> India
+              @foreach(config('countries') as $country)
+              <div class="dropdown-item" onclick="selectJourneyCountry('{{ $country['code'] }}', '{{ addslashes($country['name']) }}')">
+                <img src="https://flagcdn.com/w40/{{ $country['code'] }}.png" class="flag-icon"> {{ $country['name'] }}
               </div>
-              <div class="dropdown-item" onclick="selectJourneyCountry('us', 'USA')">
-                <img src="https://flagcdn.com/w40/us.png" class="flag-icon"> USA
-              </div>
-              <div class="dropdown-item" onclick="selectJourneyCountry('gb', 'United Kingdom')">
-                <img src="https://flagcdn.com/w40/gb.png" class="flag-icon"> United Kingdom
-              </div>
+              @endforeach
             </div>
 
             <input type="text" name="country" id="journey-country-input" placeholder="Country Name" value="{{ old('country') }}" />
@@ -474,6 +467,9 @@
     document.addEventListener("DOMContentLoaded", function () {
         const oldCode = "{{ old('country_code', '+91') }}";
         const codeMap = {
+            @foreach(array_reverse(config('countries')) as $country)
+            '{{ $country['dial'] }}': '{{ $country['code'] }}',
+            @endforeach
             '+91': 'in',
             '+1': 'us',
             '+44': 'gb'
@@ -486,11 +482,31 @@
         }
         document.getElementById('journey_country_code').value = oldCode;
         
-        // Also map country input if old value exists, though visual update might need custom map if not just code
-        const oldCountry = "{{ old('country') }}";
-        if(oldCountry) {
-           // We'd need to map country Name to code to update flag, assuming default US for now if not found
-           // Simpler: Just rely on value being set in input
+        const countryNameMap = {
+            @foreach(config('countries') as $country)
+            "{!! strtolower(addslashes($country['name'])) !!}": "{{ $country['code'] }}",
+            @endforeach
+        };
+
+        const journeyCountryInput = document.getElementById('journey-country-input');
+        const journeyCountryFlag = document.getElementById('journey-country-flag');
+
+        if(journeyCountryInput && journeyCountryFlag) {
+            journeyCountryInput.addEventListener('input', function() {
+                const typedName = this.value.trim().toLowerCase();
+                if(countryNameMap[typedName]) {
+                    journeyCountryFlag.src = `https://flagcdn.com/w40/${countryNameMap[typedName]}.png`;
+                }
+            });
+
+            const oldCountry = "{{ old('country') }}";
+            if(oldCountry) {
+                journeyCountryInput.value = oldCountry;
+                const typedName = oldCountry.trim().toLowerCase();
+                if(countryNameMap[typedName]) {
+                    journeyCountryFlag.src = `https://flagcdn.com/w40/${countryNameMap[typedName]}.png`;
+                }
+            }
         }
     });
 </script>

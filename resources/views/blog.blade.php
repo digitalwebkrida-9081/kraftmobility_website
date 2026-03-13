@@ -16,7 +16,7 @@
 
       <div class="hero-overlay"></div>
 
-      <div class="hero-content">
+      <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
         <h1>Latest News in Kraft Mobility Services</h1>
       </div>
     </section>

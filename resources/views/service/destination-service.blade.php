@@ -17,7 +17,7 @@
 
       <!-- <div class="hero-overlay"></div> -->
 
-      <!-- <div class="hero-content">
+      <!-- <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
         <h1>ABOUT US</h1>
       </div> -->
     </section>
@@ -39,8 +39,8 @@
 
     <section class="destination-details">
       <div class="details-container">
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/destination-1.jpg') }}"
               alt="Orientation Program"
@@ -60,8 +60,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img src="{{ asset('assets/images/destination-2.jpg') }}" alt="Home Search" />
           </div>
           <div class="detail-content">
@@ -79,8 +79,8 @@
           </div>
         </div>
 
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img src="{{ asset('assets/images/destination-3.jpg') }}" alt="School Search" />
           </div>
           <div class="detail-content">
@@ -97,8 +97,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img src="{{ asset('assets/images/destination-4.jpg') }}" alt="Settling-in" />
           </div>
           <div class="detail-content">
@@ -115,8 +115,8 @@
           </div>
         </div>
 
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/destination-5.jpg') }}"
               alt="Departure Support"
@@ -136,8 +136,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/destination-6.jpg') }}"
               alt="Tenancy Management"

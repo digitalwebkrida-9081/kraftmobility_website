@@ -12,7 +12,7 @@
 
     <!-- <div class="hero-overlay"></div> -->
 
-    <!-- <div class="hero-content">
+    <!-- <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
             <h1>ABOUT US</h1>
           </div> -->
   </section>

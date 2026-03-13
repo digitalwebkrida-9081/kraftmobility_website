@@ -17,7 +17,7 @@
 
       <!-- <div class="hero-overlay"></div> -->
 
-      <!-- <div class="hero-content">
+      <!-- <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
         <h1>ABOUT US</h1>
       </div> -->
     </section>
@@ -39,8 +39,8 @@
 
     <section class="destination-details">
       <div class="details-container">
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img
               src="{{ asset('assets/images/immigration-1.jpg') }}"
               alt="Orientation Program"
@@ -60,8 +60,8 @@
           </div>
         </div>
 
-        <div class="detail-row reverse-layout">
-          <div class="detail-image">
+        <div class="detail-row reverse-layout" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img src="{{ asset('assets/images/immigration-2.jpg') }}" alt="Home Search" />
           </div>
           <div class="detail-content">
@@ -77,8 +77,8 @@
           </div>
         </div>
 
-        <div class="detail-row">
-          <div class="detail-image">
+        <div class="detail-row" data-aos="fade-up">
+          <div class="detail-image" data-aos="fade-right">
             <img src="{{ asset('assets/images/immigration-3.jpg') }}" alt="School Search" />
           </div>
           <div class="detail-content">

@@ -5,6 +5,9 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\Contact;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Log;
+use App\Mail\ContactFormMail;
 
 class ContactController extends Controller
 {
@@ -28,13 +31,22 @@ class ContactController extends Controller
 
         $validatedData = $validator->validated();
 
-
         // Merge country code and phone number
         if ($request->has('country_code')) {
             $validatedData['phone'] = $request->country_code . ' ' . $validatedData['phone'];
         }
 
         Contact::create($validatedData);
+
+        // Send email notification asynchronously
+        defer(function () use ($validatedData) {
+            try {
+                $adminEmail = env('MAIL_TO_ADDRESS', 'info@kraftmobility.com');
+                Mail::to($adminEmail)->send(new ContactFormMail($validatedData));
+            } catch (\Exception $e) {
+                Log::error('Contact form email failed to send: ' . $e->getMessage());
+            }
+        });
 
         return redirect()->to(url()->previous() . '#contact-form')->with('success', 'Your message has been sent successfully!');
     }

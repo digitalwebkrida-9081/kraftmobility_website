@@ -8,20 +8,21 @@
 
 @section('content')
   <section class="contact-section">
-    <div class="contact-header">
+    <div class="contact-header" data-aos="fade-down">
       <h2>Start Your Journey, with us</h2>
       <p>Simplifying Transitions, Empowering New Beginnings</p>
     </div>
 
     <div class="contact-container">
-      @if(session('success'))
-          <div class="alert alert-success" style="color: green; margin-bottom: 20px;">
-              {{ session('success') }}
-          </div>
-      @endif
-
-      <form class="contact-form" action="{{ route('contact.store') }}" method="POST">
+      <form class="contact-form" data-aos="fade-right" action="{{ route('contact.store') }}" method="POST" id="contact-form">
         @csrf
+        
+        @if(session('success'))
+            <div class="alert alert-success" style="background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; padding: 15px; border-radius: 8px; margin-bottom: 25px; font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 500; text-align: center;">
+                {{ session('success') }}
+            </div>
+        @endif
+
         <div class="form-grid">
           <div class="form-group">
             <label for="firstName">First Name</label>
@@ -54,18 +55,11 @@
               </div>
               
               <div class="dropdown-list" id="phone-dropdown">
-                <div class="dropdown-item" onclick="selectPhone('in', '+91'); setContactCode('+91')">
-                  <img src="https://flagcdn.com/w40/in.png" class="flag-icon"> India (+91)
+                @foreach(config('countries') as $country)
+                <div class="dropdown-item" onclick="selectPhone('{{ $country['code'] }}', '{{ $country['dial'] }}'); setContactCode('{{ $country['dial'] }}')">
+                  <img src="https://flagcdn.com/w40/{{ $country['code'] }}.png" class="flag-icon"> {{ $country['name'] }} ({{ $country['dial'] }})
                 </div>
-                <div class="dropdown-item" onclick="selectPhone('us', '+1'); setContactCode('+1')">
-                  <img src="https://flagcdn.com/w40/us.png" class="flag-icon"> USA (+1)
-                </div>
-                <div class="dropdown-item" onclick="selectPhone('gb', '+44'); setContactCode('+44')">
-                  <img src="https://flagcdn.com/w40/gb.png" class="flag-icon"> UK (+44)
-                </div>
-                 <div class="dropdown-item" onclick="selectPhone('ca', '+1'); setContactCode('+1')">
-                  <img src="https://flagcdn.com/w40/ca.png" class="flag-icon"> Canada (+1)
-                </div>
+                @endforeach
               </div>
 
               <input type="tel" id="phone" name="phone" placeholder="Enter Your Contact" value="{{ old('phone') }}" />
@@ -105,18 +99,11 @@
               </div>
 
               <div class="dropdown-list" id="country-dropdown">
-                 <div class="dropdown-item" onclick="selectCountry('in', 'India')">
-                  <img src="https://flagcdn.com/w40/in.png" class="flag-icon"> India
+                @foreach(config('countries') as $country)
+                <div class="dropdown-item" onclick="selectCountry('{{ $country['code'] }}', '{{ addslashes($country['name']) }}')">
+                  <img src="https://flagcdn.com/w40/{{ $country['code'] }}.png" class="flag-icon"> {{ $country['name'] }}
                 </div>
-                <div class="dropdown-item" onclick="selectCountry('us', 'USA')">
-                  <img src="https://flagcdn.com/w40/us.png" class="flag-icon"> USA
-                </div>
-                <div class="dropdown-item" onclick="selectCountry('gb', 'United Kingdom')">
-                  <img src="https://flagcdn.com/w40/gb.png" class="flag-icon"> United Kingdom
-                </div>
-                 <div class="dropdown-item" onclick="selectCountry('ca', 'Canada')">
-                  <img src="https://flagcdn.com/w40/ca.png" class="flag-icon"> Canada
-                </div>
+                @endforeach
               </div>
 
               <input type="text" id="country" name="country" placeholder="Country Name" value="{{ old('country') }}" />
@@ -138,11 +125,11 @@
         <button type="submit" class="btn-submit">Submit</button>
       </form>
 
-      <div class="contact-info-card">
+      <div class="contact-info-card" data-aos="fade-left">
         <h3>Get in touch with <span>us</span></h3>
         <p class="info-subtitle">You can also reach out to us at</p>
 
-        <div class="info-item">
+        <div class="info-item" data-aos="fade-up" data-aos-delay="100">
           <div class="info-icon">📍</div>
           <div class="info-details">
             <h4>Bangalore, India</h4>
@@ -150,7 +137,7 @@
           </div>
         </div>
 
-        <div class="info-item">
+        <div class="info-item" data-aos="fade-up" data-aos-delay="100">
           <div class="info-icon">📞</div>
           <div class="info-details">
             <h4>Call Us On</h4>
@@ -158,7 +145,7 @@
           </div>
         </div>
 
-        <div class="info-item">
+        <div class="info-item" data-aos="fade-up" data-aos-delay="100">
           <div class="info-icon">✉️</div>
           <div class="info-details">
             <h4>Mail Us @</h4>
@@ -166,7 +153,7 @@
           </div>
         </div>
 
-        <div class="info-item">
+        <div class="info-item" data-aos="fade-up" data-aos-delay="100">
           <div class="info-icon">🌐</div>
           <div class="info-details">
             <h4>Website</h4>
@@ -186,12 +173,11 @@
      document.addEventListener("DOMContentLoaded", function () {
         const oldCode = "{{ old('country_code', '+91') }}";
         const codeMap = {
+            @foreach(array_reverse(config('countries')) as $country)
+            '{{ $country['dial'] }}': '{{ $country['code'] }}',
+            @endforeach
             '+1': 'us',
-            '+91': 'in',
-            '+44': 'gb',
-            '+49': 'de', // Assuming maybe needed or legacy
-            '+61': 'au',
-            '+971': 'ae'
+            '+44': 'gb'
         };
         const countryCode = codeMap[oldCode] || 'in';
         
@@ -201,10 +187,31 @@
         }
         document.getElementById('contact_country_code').value = oldCode;
         
-        const oldCountry = "{{ old('country') }}";
-         if(oldCountry) {
-             document.getElementById('country').value = oldCountry;
-             // Could update flag if we had map
+        const countryNameMap = {
+            @foreach(config('countries') as $country)
+            "{!! strtolower(addslashes($country['name'])) !!}": "{{ $country['code'] }}",
+            @endforeach
+        };
+
+        const countryInput = document.getElementById('country');
+        const countryFlag = document.getElementById('selected-country-flag');
+
+        if(countryInput && countryFlag) {
+            countryInput.addEventListener('input', function() {
+                const typedName = this.value.trim().toLowerCase();
+                if(countryNameMap[typedName]) {
+                    countryFlag.src = `https://flagcdn.com/w40/${countryNameMap[typedName]}.png`;
+                }
+            });
+
+            const oldCountry = "{{ old('country') }}";
+            if(oldCountry) {
+                countryInput.value = oldCountry;
+                const typedName = oldCountry.trim().toLowerCase();
+                if(countryNameMap[typedName]) {
+                    countryFlag.src = `https://flagcdn.com/w40/${countryNameMap[typedName]}.png`;
+                }
+            }
         }
     });
 </script>

@@ -8,11 +8,7 @@
 
 @section('content')
   <section class="about-hero">
-    <img
-      src="{{ asset('assets/images/About-us-bg.jpg') }}"
-      alt="About Background"
-      class="hero-image"
-    />
+    <img src="{{ asset('assets/images/About-us-bg.jpg') }}" alt="About Background" class="hero-image" />
 
     <div class="hero-overlay"></div>
 
@@ -48,11 +44,7 @@
       </div>
 
       <div class="mission-image-wrapper">
-        <img
-          src="{{ asset('assets/images/about-us-mission.png') }}"
-          alt="Kraft Mobility Mission"
-          class="mission-img"
-        />
+        <img src="{{ asset('assets/images/about-us-mission.png') }}" alt="Kraft Mobility Mission" class="mission-img" />
       </div>
     </div>
   </section>
@@ -67,11 +59,7 @@
       <div class="leader-card">
         <div class="leader-image-wrapper">
           <div class="leader-bg-shape"></div>
-          <img
-            src="{{ asset('assets/images/meet-our-leader-1.jpg') }}"
-            alt="Rahul Singh"
-            class="leader-img"
-          />
+          <img src="{{ asset('assets/images/meet-our-leader-1.jpg') }}" alt="Rahul Singh" class="leader-img" />
         </div>
 
         <div class="leader-info">
@@ -100,20 +88,16 @@
       <div class="leader-card reverse-layout">
         <div class="leader-image-wrapper">
           <div class="leader-bg-shape"></div>
-          <img
-            src="{{ asset('assets/images/meet-our-leader-1.jpg') }}"
-            alt="Arijeet Dey"
-            class="leader-img"
-          />
+          <img src="{{ asset('assets/images/meet-our-leader-1.jpg') }}" alt="Arijit Dey" class="leader-img" />
         </div>
 
         <div class="leader-info">
-          <h3 class="leader-name">Arijeet Dey</h3>
+          <h3 class="leader-name">Arijit Dey</h3>
           <span class="leader-role">Co-founder and Director Sales</span>
 
           <div class="leader-bio">
             <p>
-              Arijeet is a commerce graduate from Delhi University and is
+              Arijit is a commerce graduate from Delhi University and is
               currently based in Pune. He brings over 12 years of experience
               in client servicing and has worked with organizations such as
               Aviva Global Services, Santa Fe Relocation, Brunel, and PMR in
@@ -123,7 +107,7 @@
             </p>
             <p>
               Known for his “never-say-die” attitude and strong
-              problem-solving skills, Arijeet takes pride in delivering
+              problem-solving skills, Arijit takes pride in delivering
               effective solutions to clients. In his free time, he enjoys
               spending quality moments with his family and close friends.
             </p>
@@ -156,11 +140,7 @@
     <div class="philosophy-container">
       <div class="ph-row">
         <div class="ph-image-wrapper">
-          <img
-            src="{{ asset('assets/images/philosophy-1.jpg') }}"
-            alt="Our Philosophy"
-            class="ph-img"
-          />
+          <img src="{{ asset('assets/images/philosophy-1.jpg') }}" alt="Our Philosophy" class="ph-img" />
         </div>
 
         <div class="ph-content">
@@ -184,15 +164,9 @@
         </div>
 
         <div class="ph-image-wrapper">
-          <img
-            src="{{ asset('assets/images/philosophy-2.jpg') }}"
-            alt="Our Expertise"
-            class="ph-img"
-          />
+          <img src="{{ asset('assets/images/philosophy-2.jpg') }}" alt="Our Expertise" class="ph-img" />
         </div>
       </div>
     </div>
   </section>
 @endsection
-
-

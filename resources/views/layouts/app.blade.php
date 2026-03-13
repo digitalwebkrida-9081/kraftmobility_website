@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>@yield('title', 'Kraft Mobility')</title>
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/favicon_io/favicon.svg') }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}" />
+  <link rel="stylesheet" href="{{ asset('assets/css/animations.css') }}" />
   <link rel="stylesheet" href="{{ asset('index.css') }}" />
   <link rel="stylesheet" href="{{ asset('services/services.css') }}" />
+
+  <!-- AOS CSS for scroll animations (deferred loading for page speed) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  </noscript>
+
   @stack('styles')
 </head>
 
-<body>
+<body class="fade-in-body">
   <header class="main-header">
     <div class="header-container">
       <a href="{{ route('home') }}">
@@ -86,10 +97,7 @@
 
               <a href="{{ route('locations.kolakata') }}" class="service-box">
                 <div class="icon-wrapper">
-                  <img
-                    src="{{ asset('assets/images/kolakata-home-location.png') }}"
-                    alt="Kolkata"
-                  />
+                  <img src="{{ asset('assets/images/kolakata-home-location.png') }}" alt="Kolkata" />
                 </div>
                 <span>Kolkata</span>
               </a>
@@ -190,41 +198,122 @@
   </main>
 
   <footer class="main-footer">
-    <div class="footer-content">
-      <div class="footer-logo-wrapper">
-        <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo" class="logo-image" />
-      </div>
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Column 1: Brand Info -->
+        <div class="footer-column brand-info">
+          <div class="footer-logo-wrapper">
+            <img src="{{ asset('assets/images/logo.svg') }}" alt="Logo" class="logo-image" />
+          </div>
+          <div class="footer-text">
+            <h3>Relocation is an emotional journey</h3>
+            <p>“Finding a sense of belonging in unfamiliar surroundings”</p>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/people/Kraft-Mobility/61583310869078/" target="_blank"
+              class="social-icon facebook" aria-label="Facebook">
+              <img src="{{ asset('assets/images/facebook-icon.png') }}" alt="Facebook Icon" />
+            </a>
+            <a href="https://www.instagram.com/kraftmobility.in/" target="_blank" class="social-icon instagram"
+              aria-label="Instagram">
+              <img src="{{ asset('assets/images/instagram-icon.png') }}" alt="Instagram Icon" />
+            </a>
+            <a href="https://www.linkedin.com/company/kraft-mobility-private-limited/" target="_blank"
+              class="social-icon linkedin" aria-label="LinkedIn">
+              <img src="{{ asset('assets/images/linkedin-icon.png') }}" alt="LinkedIn Icon" />
+            </a>
+            <a href="https://x.com/KraftMobility" target="_blank" class="social-icon twitter" aria-label="Twitter">
+              <img src="{{ asset('assets/images/twitter-icon.png') }}" alt="Twitter Icon" />
+            </a>
+          </div>
+        </div>
 
-      <div class="footer-divider-small"></div>
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="{{ route('home') }}">Home</a></li>
+            <li><a href="{{ route('about') }}">About Us</a></li>
+            <li><a href="{{ route('contact') }}">Contact Us</a></li>
+          </ul>
+        </div>
 
-      <div class="footer-text">
-        <h3>Relocation is an emotional journey</h3>
-        <p>“Finding a sense of belonging in unfamiliar surroundings”</p>
-      </div>
+        <!-- Column 3: Services -->
+        <div class="footer-column">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="{{ route('services.destination') }}">Destination Service</a></li>
+            <li><a href="{{ route('services.immigration') }}">Immigration Service</a></li>
+            <li><a href="{{ route('services.shipment_household') }}">Shipment & Household</a></li>
+            <li><a href="{{ route('services.tax_advisory') }}">Tax Advisory Service</a></li>
+            <li><a href="{{ route('services.furniture_rental') }}">Furniture Rental</a></li>
+            <li><a href="{{ route('services.car_rental') }}">Car Rental Service</a></li>
+            <li><a href="{{ route('services.corporate_housing') }}">Corporate Housing</a></li>
+            <li><a href="{{ route('services.pr_service') }}">PR Service</a></li>
+          </ul>
+        </div>
 
-      <div class="social-links">
-        <a href="https://www.facebook.com/people/Kraft-Mobility/61583310869078/" target="_blank" class="social-icon facebook" aria-label="Facebook"><img src="{{ asset('assets/images/facebook-icon.png') }}"
-            alt="Facebook Icon" /></a>
-        <a href="https://www.instagram.com/kraftmobility.in/" target="_blank" class="social-icon instagram" aria-label="Instagram"><img src="{{ asset('assets/images/instagram-icon.png') }}"
-            alt="Instagram Icon">
-          <a href="https://www.linkedin.com/company/kraft-mobility-private-limited/" target="_blank" class="social-icon linkedin" aria-label="LinkedIn"><img src="{{ asset('assets/images/linkedin-icon.png') }}"
-              alt="LinkedIn Icon" /></a>
-          <a href="https://x.com/KraftMobility" target="_blank" class="social-icon twitter" aria-label="Twitter"><img src="{{ asset('assets/images/twitter-icon.png') }}"
-              alt="Twitter Icon"></a>
+        <!-- Column 4: Locations -->
+        <div class="footer-column">
+          <h4>Our Locations</h4>
+          <ul class="footer-links">
+            <li><a href="{{ route('locations.mumbai') }}">Mumbai</a></li>
+            <li><a href="{{ route('locations.bengaluru') }}">Bengaluru</a></li>
+            <li><a href="{{ route('locations.pune') }}">Pune</a></li>
+            <li><a href="{{ route('locations.chennai') }}">Chennai</a></li>
+            <li><a href="{{ route('locations.hydrabad') }}">Hyderabad</a></li>
+            <li><a href="{{ route('locations.delhi') }}">Delhi</a></li>
+            <li><a href="{{ route('locations.ahmedabad') }}">Ahmedabad</a></li>
+            <li><a href="{{ route('locations.kolakata') }}">Kolkata</a></li>
+            <li><a href="{{ route('locations.guwahati') }}">Guwahati</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 5: Legal -->
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="{{ route('privacy') }}">Privacy Policy</a></li>
+            <li><a href="{{ route('terms') }}">Terms & Conditions</a></li>
+            <li><a href="{{ route('disclaimer') }}">Website Disclaimer</a></li>
+            <li><a href="{{ route('cookie_policy') }}">Cookie Policy</a></li>
+          </ul>
+        </div>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p class="copyright">
-        Copyright © {{ date('Y') }} kraftmobility - All Rights Reserved.
-      </p>
-      <a href="#" class="privacy-policy">Privacy Policy</a>
+      <div class="footer-bottom-container">
+        <p class="copyright">
+          Copyright © {{ date('Y') }} kraftmobility - All Rights Reserved.
+        </p>
+      </div>
     </div>
   </footer>
 
   <script src="{{ asset('assets/js/script.js') }}"></script>
+
+  <!-- AOS JS and Initialization (Deferred to prevent parsing blocks) -->
+  <!-- Because we want to init it within a script tag safely without a separate file, we listen for DOMContentLoaded. -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // We set a small timeout to let the browser parse the async loaded AOS script
+      // However since AOS is 'defer', we can wait for 'load' event instead
+      window.addEventListener('load', function () {
+        if (typeof AOS !== 'undefined') {
+          AOS.init({
+            duration: 800,           // Animation duration
+            easing: 'ease-out-cubic',// Smooth easing
+            once: true,              // Run animation only once
+            offset: 50               // Offset (in px) trigger point
+          });
+        }
+      });
+    });
+  </script>
+
   @stack('scripts')
 </body>
+
 </html>
-
-
