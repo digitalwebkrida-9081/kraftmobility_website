@@ -313,6 +313,38 @@
     });
   </script>
 
+  <!-- ============================================== -->
+  <!-- PRE-BUILT AI CHATBOT WIDGET (BOTPRESS - FREE)  -->
+  <!-- ============================================== -->
+  <!-- Botpress is completely free for up to 1,000 incoming messages/month and allows you to build custom AI agents. -->
+  <!-- <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script> -->
+  <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+  <script src="https://files.bpcontent.cloud/2026/03/14/05/20260314051336-1LK6D12S.js" defer></script>
+  <script>
+    // To activate this chatbot:
+    // 1. Go to https://botpress.com/ and sign up for free.
+    // 2. Create a new Bot and "Train" it with your website URL (www.kraftmobility.in).
+    // 3. Go to the "Integrations" tab -> "Webchat" -> "Pre-configured wrapper".
+    // 4. Copy your `clientId` and place it below to replace 'YOUR_BOTPRESS_CLIENT_ID'
+    
+    // window.botpressWebChat.init({
+    //     "composerPlaceholder": "Ask me anything...",
+    //     "botConversationDescription": "Kraft Mobility AI Assistant",
+    //     "botId": "YOUR_BOTPRESS_CLIENT_ID",
+    //     "hostUrl": "https://cdn.botpress.cloud/webchat/v1",
+    //     "messagingUrl": "https://messaging.botpress.cloud",
+    //     "clientId": "YOUR_BOTPRESS_CLIENT_ID",
+    //     "webhookId": "YOUR_BOTPRESS_WEBHOOK_ID",
+    //     "lazySocket": true,
+    //     "themeName": "prism",
+    //     "botName": "Kraft Mobility Assistant",
+    //     "stylesheet": "https://webchat-styler-css.botpress.app/prod/code/e760c382-b7ce-4bb5-a359-247656cc3fd4/v13210/style.css",
+    //     "frontendVersion": "v1",
+    //     "theme": "prism",
+    //     "themeColor": "#2563eb"
+    // });
+  </script>
+
   @stack('scripts')
 </body>
 
